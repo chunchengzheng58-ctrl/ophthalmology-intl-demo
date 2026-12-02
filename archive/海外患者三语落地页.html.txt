@@ -1,0 +1,1088 @@
+<!doctype html>
+<!--
+  交付说明（不会显示在页面上）
+  ────────────────────────────────
+  语种直达：页面地址后加 ?lang=zh / ?lang=en / ?lang=ar
+  正式上线前需要替换的 6 处：
+  1. 脚本顶部 CONFIG：email、whatsapp（WhatsApp 只填数字，含国家码）
+  2. 品牌名与主体：i18n 键 brand.cn / foot.rights / foot.brief（中英阿各一份）
+  3. 页脚联系方式、主体信息、免责声明（foot.disc）
+  4. <head> 中 canonical、hreflang、og 里的 example.com 换成真实域名
+  5. 页脚「示例页面，正式上线前请替换主体信息与联系方式」一行，替换后可删
+  6. 若愿意公开价格区间，追加到「费用」区块的报价说明
+  说明：本页只做信息展示与留资，不含后端；表单提交后生成 WhatsApp / 邮件内容，
+        由访客本人确认发送，因此无需服务器即可上线。
+-->
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>视线 Sightline｜海外患者白内障与屈光手术远程评估</title>
+<meta name="description" content="面向海外患者的白内障与屈光手术信息、远程评估与来华行程协调。中文、英语、阿拉伯语，3 个工作日内给出书面意见。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/?lang=zh">
+<link rel="alternate" hreflang="zh-Hans" href="https://example.com/?lang=zh">
+<link rel="alternate" hreflang="en" href="https://example.com/?lang=en">
+<link rel="alternate" hreflang="ar" href="https://example.com/?lang=ar">
+<link rel="alternate" hreflang="x-default" href="https://example.com/?lang=en">
+<meta property="og:type" content="website">
+<meta property="og:title" content="视线 Sightline｜海外患者白内障与屈光手术远程评估">
+<meta property="og:description" content="三语远程评估，3 个工作日内给出书面意见；费用在评估后一次讲清。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta name="theme-color" content="#0E1C19">
+<link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230C5F55'/><g fill='%23F0F2F0'><rect x='9' y='7' width='4' height='18'/><rect x='9' y='7' width='14' height='4'/><rect x='9' y='13.5' width='11' height='4'/><rect x='9' y='20' width='14' height='4'/></g></svg>">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=Source+Sans+3:wght@300;400;600&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap">
+<style>
+/* ================= 设计变量 ================= */
+:root{
+  --paper:#F0F2F0;
+  --paper-2:#E6EAE6;
+  --surface:#FAFBF9;
+  --ink:#0E1C19;
+  --ink-2:#35453F;
+  --muted:#64716C;
+  --line:#D2D9D3;
+  --line-2:#B7C0BA;
+  --teal:#0C5F55;
+  --teal-d:#083F39;
+  --brass:#A87F3C;
+  --maxw:1160px;
+  --serif:"Newsreader","Noto Serif SC","Noto Naskh Arabic","Songti SC",Georgia,"Times New Roman",serif;
+  --sans:"Source Sans 3","Noto Sans SC","Noto Sans Arabic",-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;font-weight:400;line-height:1.78;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+[dir="rtl"] body{line-height:1.98;font-size:17.5px}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+ul{list-style:none;padding:0}
+button,input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--teal);color:#fff}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.wrap{max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(20px,4.2vw,56px)}
+
+/* ================= 排印 ================= */
+.kicker{display:flex;align-items:center;gap:.7rem;font-family:var(--sans);font-size:.82rem;font-weight:600;color:var(--muted);letter-spacing:.02em}
+.kicker::before{content:"";flex:0 0 auto;width:22px;height:1px;background:var(--brass)}
+.h2{font-family:var(--serif);font-weight:500;font-size:clamp(27px,3.3vw,43px);line-height:1.14;letter-spacing:-.012em;text-wrap:balance}
+[dir="rtl"] .h2{line-height:1.45;letter-spacing:0}
+.prose{max-width:33em;color:var(--ink-2)}
+.prose strong{font-weight:600;color:var(--ink)}
+.small{font-size:.84rem;color:var(--muted);line-height:1.7}
+.num{unicode-bidi:plaintext;direction:ltr;display:inline-block}
+
+/* ================= 导航 ================= */
+.nav{position:sticky;top:0;z-index:60;background:rgba(240,242,240,.88);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--line)}
+.nav__in{display:flex;align-items:center;gap:clamp(14px,2.4vw,34px);min-height:66px}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;flex:0 0 auto}
+.brand__mark{width:26px;height:26px;flex:0 0 auto}
+.brand__tx{display:flex;flex-direction:column;line-height:1.15}
+.brand__cn{font-family:var(--serif);font-size:1.02rem;font-weight:600;letter-spacing:.01em}
+.brand__en{font-size:.66rem;letter-spacing:.14em;color:var(--muted)}
+html[lang="en"] .brand__en{display:none}
+.nav__links{display:flex;align-items:center;gap:clamp(12px,1.8vw,26px);margin-inline-start:auto;font-size:.9rem}
+.nav__links a{text-decoration:none;color:var(--ink-2);padding-block:.35rem;border-bottom:1px solid transparent;transition:color .18s,border-color .18s}
+.nav__links a:hover{color:var(--teal);border-bottom-color:var(--teal)}
+.langs{display:flex;align-items:center;gap:2px;border:1px solid var(--line);padding:2px}
+.langs button{appearance:none;border:0;background:transparent;padding:.3rem .55rem;font-size:.76rem;letter-spacing:.04em;color:var(--muted);cursor:pointer;line-height:1}
+.langs button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.nav__cta{display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;font-size:.9rem;font-weight:600;color:var(--paper)!important;background:var(--teal);padding:.62rem 1rem;white-space:nowrap;border-bottom:1px solid transparent}
+.nav__links .nav__cta:hover{background:var(--teal-d);color:var(--paper);border-bottom-color:transparent}
+@media (max-width:880px){.nav__links a:not(.nav__cta){display:none}.nav__links{gap:8px}.nav__cta{padding:.5rem .7rem;font-size:.82rem}}
+
+/* ================= Hero ================= */
+.hero{background:var(--ink);color:#EDF0ED;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(58% 72% at 84% 46%,rgba(168,127,60,.20),rgba(168,127,60,.05) 46%,transparent 72%);pointer-events:none}
+.hero__grid{display:grid;grid-template-columns:1.26fr .74fr;gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(48px,7.4vw,104px) clamp(44px,5.6vw,86px);position:relative;z-index:1}
+.hero__kicker{color:#9FB0A9}
+.hero__kicker::before{background:var(--brass)}
+.hero__h1{font-family:var(--serif);font-weight:500;font-size:clamp(32px,4.4vw,56px);line-height:1.14;letter-spacing:-.018em;margin-block:.7rem 1.1rem;max-width:14em}
+[dir="rtl"] .hero__h1{line-height:1.4;letter-spacing:0;max-width:16em}
+html[lang="en"] .hero__h1,html[lang="ar"] .hero__h1{text-wrap:balance}
+.hero__sub{max-width:32em;color:#C6D0CA;font-size:1.02rem;line-height:1.8}
+.hero__cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-block:2rem 1.9rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.95rem 1.55rem;text-decoration:none;font-weight:600;font-size:.98rem;border:1px solid transparent;border-radius:2px;cursor:pointer;transition:background .18s,color .18s,border-color .18s,transform .18s}
+.btn svg{width:15px;height:15px;flex:0 0 auto}
+.btn--solid{background:var(--teal);color:#fff}
+.btn--solid:hover{background:#0A5148}
+.btn--ghost{border-color:rgba(237,240,237,.42);color:#EDF0ED}
+.btn--ghost:hover{background:rgba(237,240,237,.09);border-color:rgba(237,240,237,.7)}
+.btn--dark{background:var(--ink);color:var(--paper)}
+.btn--dark:hover{background:#000}
+.chips{display:flex;flex-wrap:wrap;gap:0;font-size:.85rem;color:#AEBDB6}
+.chips li{padding-inline:1.1rem;border-inline-start:1px solid rgba(237,240,237,.16)}
+.chips li:first-child{padding-inline-start:0;border-inline-start:0}
+.chips li span{display:block;color:#EDF0ED;font-weight:500}
+.hero__art{position:relative;display:flex;justify-content:center}
+.opto{width:100%;max-width:340px;color:rgba(237,240,237,.42)}
+.opto g{fill:currentColor}
+.opto .e-brass{color:var(--brass)}
+.hero__note{position:absolute;inset-block-end:6px;inset-inline-start:calc(50% - 170px);font-size:.62rem;letter-spacing:.2em;color:#71857C;text-transform:uppercase}
+@media (max-width:920px){
+  .hero__grid{grid-template-columns:1fr;gap:34px}
+  .hero__art{justify-content:flex-start;order:2}
+  .opto{max-width:250px}
+  .hero__note{inset-inline-start:calc(50% - 125px)}
+}
+@media (max-width:560px){.chips{flex-direction:column;gap:.55rem}.chips li{padding-inline-start:0;border-inline-start:0;border-inline-end:0}}
+
+/* ================= 区块骨架 ================= */
+.sec{padding-block:clamp(56px,7.4vw,100px)}
+.sec--white{background:var(--surface)}
+.sec--tint{background:var(--paper-2)}
+.sec__head{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(20px,4vw,72px);align-items:end;margin-block-end:clamp(30px,4vw,56px)}
+.sec__head .h2{margin-block-start:.6rem}
+.sec__lead{max-width:30em;color:var(--ink-2)}
+.sec,.apply{scroll-margin-top:82px}
+.tablewrap{width:100%}
+@media (max-width:820px){.sec__head{grid-template-columns:1fr;align-items:start;gap:16px}}
+
+/* ================= 四问网格 ================= */
+.qgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line-2)}
+.qcell{padding:clamp(22px,3vw,36px) clamp(0px,2.6vw,34px) clamp(22px,3vw,34px) 0;border-bottom:1px solid var(--line)}
+.qcell:nth-child(odd){padding-inline-end:clamp(20px,3vw,40px)}
+.qcell:nth-child(even){padding-inline-start:clamp(20px,3vw,40px);border-inline-start:1px solid var(--line)}
+.qcell q{display:block;font-family:var(--serif);font-size:clamp(19px,2.1vw,25px);line-height:1.35;color:var(--ink);quotes:"“" "”" "‘" "’";margin-block-end:.6rem}
+html[lang="zh-Hans"] .qcell q{quotes:"「" "」" "“" "”"}
+.qcell p{color:var(--ink-2);font-size:.95rem;max-width:30em;margin-block-end:.9rem}
+.jump{display:inline-flex;align-items:center;gap:.4rem;font-size:.82rem;font-weight:600;color:var(--teal);text-decoration:none;border-bottom:1px solid currentColor;padding-block-end:.1rem}
+.jump svg{width:13px;height:13px}
+@media (max-width:720px){.qgrid{grid-template-columns:1fr}.qcell:nth-child(even){padding-inline-start:0;border-inline-start:0}}
+
+/* ================= 三条理由 ================= */
+.reasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3.4vw,52px)}
+.reason{border-top:1px solid var(--line-2);padding-block-start:1.5rem}
+.reason h3{font-family:var(--serif);font-size:1.32rem;font-weight:600;line-height:1.3;margin-block-end:.55rem}
+.reason p{font-size:.94rem;color:var(--ink-2)}
+.reason:nth-child(2){transform:translateY(0)}
+.callout{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;margin-block-start:clamp(34px,4.4vw,56px);padding:1.15rem 1.3rem;border:1px solid var(--line);background:var(--surface);font-size:.86rem;color:var(--ink-2);line-height:1.72}
+.callout svg{width:17px;height:17px;color:var(--brass);flex:0 0 auto;margin-block-start:.24rem}
+@media (max-width:820px){.reasons{grid-template-columns:1fr;gap:26px}}
+
+/* ================= 对比表 ================= */
+.cmp{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.93rem}
+.cmp th,.cmp td{text-align:start;vertical-align:top;padding:1.05rem .9rem;border-bottom:1px solid var(--line)}
+.cmp thead th{padding-block:0 .8rem;border-bottom:1px solid var(--line-2);font-weight:400;color:var(--muted);font-size:.8rem;letter-spacing:.03em}
+.cmp thead th:not(:first-child){font-family:var(--serif);font-size:1.08rem;color:var(--ink);letter-spacing:0;line-height:1.3}
+.cmp tbody th{font-weight:600;color:var(--ink);vertical-align:top;background:transparent;font-size:.86rem}
+.cmp tbody th{color:var(--muted);font-weight:500}
+.cmp td{color:var(--ink-2)}
+.cmp tbody tr:hover td{background:rgba(12,95,85,.035)}
+@media (max-width:720px){
+  .cmp thead{display:none}
+  .cmp,.cmp tbody,.cmp tr{display:block;width:100%}
+  .cmp tr{padding-block:.9rem;border-bottom:1px solid var(--line)}
+  .cmp tbody th{padding:0 0 .4rem;border:0;font-size:.76rem;font-weight:600;letter-spacing:.03em;color:var(--brass);background:transparent}
+  .cmp td{display:block;padding:.12rem 0;border:0;font-size:.87rem}
+  .cmp td::before{content:attr(data-col);color:var(--muted);font-size:.75rem;margin-inline-end:.45rem}
+  .cmp tbody tr:hover td{background:transparent}
+}
+
+/* ================= 五步 ================= */
+.steps{display:grid;border-top:1px solid var(--line-2)}
+.stepx{display:grid;grid-template-columns:5rem minmax(0,1fr);gap:0 clamp(16px,3vw,40px);padding-block:1.55rem;border-bottom:1px solid var(--line);align-items:start}
+.stepx__n{font-family:var(--serif);font-size:1.02rem;color:var(--brass);letter-spacing:.06em;display:flex;align-items:center;gap:.6rem;padding-block-start:.1rem}
+.stepx__n::after{content:"";flex:1 1 auto;height:1px;background:var(--line);margin-inline-start:.2rem}
+.stepx h3{font-family:var(--serif);font-size:1.16rem;font-weight:600;line-height:1.35}
+.stepx p{font-size:.92rem;color:var(--ink-2);margin-block-start:.35rem;max-width:40em}
+.stepx__meta{display:block;font-size:.76rem;color:var(--teal);font-weight:600;margin-block-start:.5rem;letter-spacing:.02em}
+@media (max-width:620px){.stepx{grid-template-columns:2.6rem minmax(0,1fr)}.stepx__n::after{display:none}}
+
+/* ================= 费用 ================= */
+.fee{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,64px)}
+.fcol h3{font-family:var(--serif);font-size:1.1rem;font-weight:600;padding-block-end:.8rem;border-bottom:1px solid var(--line-2);display:flex;align-items:baseline;gap:.6rem}
+.fcol h3 em{font-style:normal;font-size:.74rem;color:var(--muted);letter-spacing:.04em;font-family:var(--sans);font-weight:400}
+.flist li{display:grid;grid-template-columns:1.4rem minmax(0,1fr);gap:.65rem;padding-block:.85rem;border-bottom:1px solid var(--line);font-size:.93rem;color:var(--ink-2)}
+.flist svg{width:15px;height:15px;margin-block-start:.35rem}
+.flist--in svg{color:var(--teal)}
+.flist--ex svg{color:var(--brass)}
+.promise{margin-block-start:clamp(30px,4vw,48px);padding:clamp(20px,3vw,30px);background:var(--ink);color:#E7ECE8;display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.2rem;align-items:center}
+.promise p{font-family:var(--serif);font-size:clamp(16px,1.7vw,20px);line-height:1.55}
+.promise p b{color:#fff;font-weight:600}
+.promise svg{width:22px;height:22px;color:var(--brass);flex:0 0 auto}
+@media (max-width:760px){.fee{grid-template-columns:1fr}}
+
+/* ================= 可核实 ================= */
+.verify{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,4.6vw,64px);align-items:start}
+.vlist{border-top:1px solid var(--line-2)}
+.vitem{display:grid;grid-template-columns:minmax(0,1fr);gap:.25rem;padding-block:1.2rem;border-bottom:1px solid var(--line)}
+.vitem h3{font-size:.98rem;font-weight:600;display:flex;align-items:center;gap:.5rem}
+.vitem h3 svg{width:14px;height:14px;color:var(--teal);flex:0 0 auto}
+.vitem p{font-size:.88rem;color:var(--ink-2);max-width:44em}
+.vpanel{border:1px solid var(--line);background:var(--surface);padding:clamp(20px,2.6vw,28px)}
+.vpanel h3{font-family:var(--serif);font-size:1.08rem;font-weight:600;margin-block-end:.9rem}
+.vpanel ol{counter-reset:v;display:grid;gap:.85rem;font-size:.86rem;color:var(--ink-2)}
+.vpanel ol li{display:grid;grid-template-columns:1.6rem minmax(0,1fr);gap:.4rem}
+.vpanel ol li::before{counter-increment:v;content:"0" counter(v);font-family:var(--serif);color:var(--brass);font-size:.82rem}
+@media (max-width:820px){.verify{grid-template-columns:1fr}}
+
+/* ================= FAQ ================= */
+.faq{border-top:1px solid var(--line-2);max-width:56em}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;align-items:flex-start;gap:1rem;padding-block:1.15rem;cursor:pointer;list-style:none;font-family:var(--serif);font-size:clamp(16px,1.6vw,18.5px);line-height:1.45;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::marker{content:""}
+.faq summary svg{width:16px;height:16px;margin-inline-start:auto;flex:0 0 auto;color:var(--teal);transition:transform .22s ease;margin-block-start:.3rem}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq__a{padding-block:0 1.3rem;max-width:44em;color:var(--ink-2);font-size:.93rem;line-height:1.78}
+
+/* ================= 表单 ================= */
+.apply{background:var(--ink);color:#EDF0ED;position:relative;overflow:hidden}
+.apply__grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(30px,5vw,74px);align-items:start}
+.apply h2{font-family:var(--serif);font-size:clamp(26px,3.2vw,40px);font-weight:500;line-height:1.22;margin-block:.6rem 1rem;color:#fff;text-wrap:balance}
+.apply .kicker{color:#9FB0A9}
+.apply__lead{color:#BFCBC5;max-width:26em;font-size:.95rem}
+.apply__pts{margin-block-start:1.8rem;display:grid;gap:.6rem;font-size:.86rem;color:#A9B8B2}
+.apply__pts li{display:grid;grid-template-columns:1.1rem minmax(0,1fr);gap:.5rem}
+.apply__pts svg{width:13px;height:13px;color:var(--brass);margin-block-start:.3rem}
+.formcard{background:var(--surface);color:var(--ink);padding:clamp(22px,3.4vw,38px)}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem 1.6rem}
+.field{display:grid;gap:.3rem;min-width:0}
+.field--full{grid-column:1/-1}
+.field label{font-size:.78rem;font-weight:600;color:var(--muted);letter-spacing:.02em}
+.field label span{color:var(--brass)}
+.field input,.field select,.field textarea{width:100%;border:0;border-bottom:1px solid var(--line-2);background:transparent;padding:.55rem 0;font-size:.95rem;border-radius:0;appearance:none}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 12px) 1.05rem,calc(100% - 7px) 1.05rem;background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-inline-end:1.6rem}
+[dir="rtl"] .field select{background-position:12px 1.05rem,17px 1.05rem}
+.field textarea{resize:vertical;min-height:4.4rem;line-height:1.6}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-bottom-color:var(--teal)}
+.field input:invalid:not(:placeholder-shown){border-bottom-color:#B2452F}
+.form__foot{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-block-start:.4rem}
+.form__foot .btn{border:0}
+.form__note{font-size:.74rem;color:var(--muted);max-width:22em;line-height:1.6}
+.sendbox{display:none;margin-block-start:1.3rem;border:1px solid var(--line);padding:1.2rem;background:#fff}
+.sendbox[data-show="1"]{display:block}
+.sendbox h3{font-family:var(--serif);font-size:1.02rem;font-weight:600;margin-block-end:.5rem}
+.sendbox p{font-size:.84rem;color:var(--ink-2);margin-block-end:.9rem}
+.sendbox__btns{display:flex;flex-wrap:wrap;gap:.6rem}
+.sendbox__btns .btn{padding:.7rem 1rem;font-size:.86rem}
+@media (max-width:860px){.apply__grid{grid-template-columns:1fr}}
+@media (max-width:560px){.form{grid-template-columns:1fr}}
+
+/* ================= 页脚 ================= */
+.foot{background:#0A1614;color:#8FA09A;padding-block:calc(clamp(36px,5vw,64px)) 2rem;font-size:.82rem}
+.foot__grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4vw,54px);padding-block-end:2rem;border-bottom:1px solid rgba(237,240,237,.12)}
+.foot h4{font-size:.74rem;letter-spacing:.1em;color:#CBD6D1;font-weight:600;margin-block-end:.7rem}
+.foot a{text-decoration:none;color:#CBD6D1}
+.foot a:hover{color:#fff}
+.foot__brand{font-family:var(--serif);font-size:1.15rem;color:#EDF0ED;margin-block-end:.6rem}
+.foot__disc{max-width:44em;line-height:1.75;color:#7F918B;margin-block-start:1.6rem}
+.foot__base{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;margin-block-start:1.1rem;color:#6C7E78}
+@media (max-width:760px){.foot__grid{grid-template-columns:1fr;gap:24px}}
+
+/* ================= 动效克制 ================= */
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+.reveal{opacity:0;transform:translateY(10px);transition:opacity .7s ease,transform .7s ease}
+.reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<!-- ================= 导航 ================= -->
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="#top">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect x="0" y="0" width="32" height="32" fill="#0C5F55"/>
+        <rect x="9" y="7" width="4" height="18" fill="#F0F2F0"/>
+        <rect x="9" y="7" width="14" height="4" fill="#F0F2F0"/>
+        <rect x="9" y="13.5" width="11" height="4" fill="#F0F2F0"/>
+        <rect x="9" y="20" width="14" height="4" fill="#F0F2F0"/>
+      </svg>
+      <span class="brand__tx">
+        <span class="brand__cn" data-i18n="brand.cn">视线</span>
+        <span class="brand__en">SIGHTLINE</span>
+      </span>
+    </a>
+    <nav class="nav__links" aria-label="主导航">
+      <a href="#path" data-i18n="nav.a1">治疗路径</a>
+      <a href="#fee" data-i18n="nav.a2">费用与包含项</a>
+      <a href="#faq" data-i18n="nav.a3">常见问题</a>
+      <div class="langs" role="group" aria-label="Language / اللغة">
+        <button type="button" data-lang="zh" aria-pressed="true">中</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="ar" aria-pressed="false">AR</button>
+      </div>
+      <a class="nav__cta" href="#apply" data-i18n="nav.cta">申请评估</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= 首屏 ================= -->
+<section class="hero" id="top">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="kicker hero__kicker" data-i18n="hero.kicker">白内障 · 屈光手术 · 远程评估</p>
+      <h1 class="hero__h1" data-i18n="hero.h1">把眼睛的事问清楚，<br>再决定要不要飞一趟。</h1>
+      <p class="hero__sub" data-i18n="hero.sub">面向海外患者的白内障与屈光手术信息、远程评估与来华行程协调。由主刀医生本人给出书面意见，3 个工作日内回复，中文、英语、阿拉伯语均可沟通。</p>
+      <div class="hero__cta">
+        <a class="btn btn--solid" href="#apply">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          <span data-i18n="hero.cta1">申请远程评估</span>
+        </a>
+        <a class="btn btn--ghost" href="#steps" data-i18n="hero.cta2">先看五步流程</a>
+      </div>
+      <ul class="chips">
+        <li><span data-i18n="hero.c1">3 个工作日</span><span data-i18n="hero.c1s">书面意见</span></li>
+        <li><span data-i18n="hero.c2">三语沟通</span><span data-i18n="hero.c2s">中 · 英 · 阿</span></li>
+        <li><span data-i18n="hero.c3">日间手术</span><span data-i18n="hero.c3s">不必长住</span></li>
+      </ul>
+    </div>
+    <div class="hero__art" aria-hidden="true">
+      <svg class="opto" viewBox="0 0 300 312" role="presentation" focusable="false">
+        <defs>
+          <symbol id="optE" viewBox="0 0 10 10">
+            <rect x="0" y="0" width="2.4" height="10"/>
+            <rect x="0" y="0" width="7.4" height="2.4"/>
+            <rect x="0" y="3.8" width="7.4" height="2.4"/>
+            <rect x="0" y="7.6" width="7.4" height="2.4"/>
+          </symbol>
+        </defs>
+        <g>
+          <use href="#optE" xlink:href="#optE" x="117" y="6" width="66" height="66"/>
+        </g>
+        <g>
+          <use href="#optE" xlink:href="#optE" x="97" y="102" width="44" height="44"/>
+          <use href="#optE" xlink:href="#optE" x="159" y="102" width="44" height="44"/>
+        </g>
+        <g>
+          <use href="#optE" xlink:href="#optE" x="91" y="172" width="30" height="30"/>
+          <use href="#optE" xlink:href="#optE" x="135" y="172" width="30" height="30"/>
+          <use href="#optE" xlink:href="#optE" x="179" y="172" width="30" height="30"/>
+        </g>
+        <g>
+          <use href="#optE" xlink:href="#optE" x="88" y="222" width="20" height="20"/>
+          <use href="#optE" xlink:href="#optE" x="120" y="222" width="20" height="20"/>
+          <use href="#optE" xlink:href="#optE" x="152" y="222" width="20" height="20"/>
+          <use href="#optE" xlink:href="#optE" x="184" y="222" width="20" height="20"/>
+        </g>
+        <g class="e-brass">
+          <use href="#optE" xlink:href="#optE" x="92" y="262" width="14" height="14"/>
+          <use href="#optE" xlink:href="#optE" x="116" y="262" width="14" height="14"/>
+          <use href="#optE" xlink:href="#optE" x="140" y="262" width="14" height="14"/>
+          <use href="#optE" xlink:href="#optE" x="164" y="262" width="14" height="14"/>
+          <use href="#optE" xlink:href="#optE" x="188" y="262" width="14" height="14"/>
+        </g>
+        <g class="e-brass">
+          <use href="#optE" xlink:href="#optE" x="96" y="290" width="9" height="9"/>
+          <use href="#optE" xlink:href="#optE" x="115" y="290" width="9" height="9"/>
+          <use href="#optE" xlink:href="#optE" x="134" y="290" width="9" height="9"/>
+          <use href="#optE" xlink:href="#optE" x="153" y="290" width="9" height="9"/>
+          <use href="#optE" xlink:href="#optE" x="172" y="290" width="9" height="9"/>
+          <use href="#optE" xlink:href="#optE" x="191" y="290" width="9" height="9"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 01 四问 ================= -->
+<section class="sec" id="ask">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <p class="kicker" data-i18n="sec.q.kicker">患者最常问的四件事</p>
+        <h2 class="h2" data-i18n="sec.q.title">先把你最想知道的说清楚</h2>
+      </div>
+      <p class="sec__lead" data-i18n="sec.q.lead">这四个问题决定你要不要来一趟。答案都写在下面，不需要先留联系方式才能看。</p>
+    </div>
+    <div class="qgrid">
+      <div class="qcell">
+        <q data-i18n="q1.q">我这个情况，能做吗？</q>
+        <p data-i18n="q1.a">把病历、验光与影像发过来，由主刀医生本人给出书面判断：能做、建议怎么做、有哪些替代方案。判断不了的时候，会直接说不确定，需要你到院检查。</p>
+        <a class="jump" href="#steps"><span data-i18n="q1.link">看评估流程</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h13M12 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="qcell">
+        <q data-i18n="q2.q">一共要花多少钱？</q>
+        <p data-i18n="q2.a">一份书面报价，把术前检查、人工晶体型号、手术与麻醉、术后用药与复查、翻译陪诊逐项列出。评估阶段不收费，也不收定金；到院后新增项目必须先经你书面同意。</p>
+        <a class="jump" href="#fee"><span data-i18n="q2.link">看费用包含项</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h13M12 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="qcell">
+        <q data-i18n="q3.q">要在这儿待多久？</q>
+        <p data-i18n="q3.a">白内障多为日间手术，行程通常 5–7 天；屈光手术 3–5 天。复查节点提前排进日程，不额外占天数，也不会临时改期让你多住几天。</p>
+        <a class="jump" href="#steps"><span data-i18n="q3.link">看行程安排</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h13M12 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="qcell">
+        <q data-i18n="q4.q">万一出问题怎么办？</q>
+        <p data-i18n="q4.a">术后 1 天、1 周、1 月、3 月的复查节点写进出院计划；并发症的转诊路径、紧急联系人和复诊通道，在到院当天以书面形式交给你。</p>
+        <a class="jump" href="#verify"><span data-i18n="q4.link">看可核实的信息</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h13M12 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 02 就医环境 ================= -->
+<section class="sec sec--white" id="why">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <p class="kicker" data-i18n="sec.why.kicker">就医环境</p>
+        <h2 class="h2" data-i18n="sec.why.title">为什么有人愿意飞十几个小时，<br>来做一台眼睛的手术</h2>
+      </div>
+      <p class="sec__lead" data-i18n="sec.why.lead">不是因为"更先进"。是因为三件很具体的事：手术做得够多、等得够短、钱在术前就说清楚了。</p>
+    </div>
+    <div class="reasons">
+      <article class="reason">
+        <h3 data-i18n="why.r1.t">手术量大，术式成熟</h3>
+        <p data-i18n="why.r1.d">高流量眼科中心的白内障与屈光手术年例数居世界前列。术者每天重复同一台手术，设备与耗材的可得性稳定，不靠临时调配。</p>
+      </article>
+      <article class="reason">
+        <h3 data-i18n="why.r2.t">等待以周计，不以月计</h3>
+        <p data-i18n="why.r2.d">多数中心可以在数周内安排到具体手术日期。不必在本国的公立体系里排队等上几个月，等到视力继续下降。</p>
+      </article>
+      <article class="reason">
+        <h3 data-i18n="why.r3.t">项目化报价，术前讲清</h3>
+        <p data-i18n="why.r3.d">同一术式按项目报价，包含项与不含项在术前写明。到院后若需增加项目，须经你书面同意，不默认加进账单。</p>
+      </article>
+    </div>
+    <div class="callout">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v.6M12 11.4v4.6"/></svg>
+      <p data-i18n="why.note">以上只说明就医环境与流程，不构成对治疗结果的承诺。手术效果因人而异，适应证、风险与并发症以到院检查和主刀医生面诊结论为准。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 两条路径 ================= -->
+<section class="sec" id="path">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <p class="kicker" data-i18n="sec.cmp.kicker">两条路径</p>
+        <h2 class="h2" data-i18n="sec.cmp.title">先确认是白内障，还是屈光</h2>
+      </div>
+      <p class="sec__lead" data-i18n="sec.cmp.lead">这两类手术的适应证、手术时长和恢复节奏完全不同，行程安排也不一样。搞错方向，后面的准备都白做。</p>
+    </div>
+    <div class="tablewrap">
+      <table class="cmp">
+        <colgroup><col style="width:22%"><col style="width:39%"><col style="width:39%"></colgroup>
+        <thead>
+          <tr>
+            <th scope="col" data-i18n="cmp.th0">项目</th>
+            <th scope="col" data-i18n="cmp.th1">白内障（超声乳化 + 人工晶体）</th>
+            <th scope="col" data-i18n="cmp.th2">屈光（ICL / SMILE）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row" data-i18n="cmp.r1l">适合谁</th>
+            <td data-i18n="cmp.r1a">晶状体混浊、戴镜仍看不清，已影响日常</td>
+            <td data-i18n="cmp.r1b">18 岁以上，度数稳定 1 年以上，角膜条件符合</td>
+          </tr>
+          <tr>
+            <th scope="row" data-i18n="cmp.r2l">手术时长</th>
+            <td data-i18n="cmp.r2a">单眼 15–30 分钟</td>
+            <td data-i18n="cmp.r2b">单眼 10–20 分钟</td>
+          </tr>
+          <tr>
+            <th scope="row" data-i18n="cmp.r3l">麻醉方式</th>
+            <td data-i18n="cmp.r3a">表面麻醉，必要时加镇静</td>
+            <td data-i18n="cmp.r3b">表面麻醉</td>
+          </tr>
+          <tr>
+            <th scope="row" data-i18n="cmp.r4l">住院</th>
+            <td data-i18n="cmp.r4a">日间手术，当日离院</td>
+            <td data-i18n="cmp.r4b">日间手术，当日离院</td>
+          </tr>
+          <tr>
+            <th scope="row" data-i18n="cmp.r5l">多久有改善</th>
+            <td data-i18n="cmp.r5a">术后次日多有好转，稳定需 4–8 周</td>
+            <td data-i18n="cmp.r5b">术后数小时至次日，1–3 天恢复日常用眼</th>
+          </tr>
+          <tr>
+            <th scope="row" data-i18n="cmp.r6l">复查节点</th>
+            <td data-i18n="cmp.r6a">术后 1 天、1 周、1 月、3 月</td>
+            <td data-i18n="cmp.r6b">术后 1 天、1 周、1 月、6 月</td>
+          </tr>
+          <tr>
+            <th scope="row" data-i18n="cmp.r7l">能否双侧同期</th>
+            <td data-i18n="cmp.r7a">通常分次进行，间隔由医生按恢复情况决定</td>
+            <td data-i18n="cmp.r7b">通常双眼同期或隔日，依术式与角膜条件</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small" style="margin-block-start:1.1rem;max-width:46em" data-i18n="cmp.note">是否适合由术前检查决定：角膜内皮、眼压、眼底、干眼程度与全身情况都会影响方案。不符合条件时不做，不为了完成一台手术而放宽适应证。</p>
+  </div>
+</section>
+<!-- ================= 04 五步 ================= -->
+<section class="sec sec--white" id="steps">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <p class="kicker" data-i18n="sec.step.kicker">从咨询到回国</p>
+        <h2 class="h2" data-i18n="sec.step.title">五步，每一步都有明确的交付物</h2>
+      </div>
+      <p class="sec__lead" data-i18n="sec.step.lead">不承诺"全程无忧"。每一步你能拿到什么、要等多久，写在这里；做不到的会提前说。</p>
+    </div>
+    <div class="steps">
+      <article class="stepx">
+        <div class="stepx__n"><span>01</span></div>
+        <div>
+          <h3 data-i18n="step1.t">提交资料</h3>
+          <p data-i18n="step1.d">病历、验光单、角膜地形图、眼底与 OCT 影像、既往手术记录。手机拍照即可，不需要先翻译成中文，我们来做术语对照。</p>
+          <span class="stepx__meta" data-i18n="step1.m">约 10 分钟</span>
+        </div>
+      </article>
+      <article class="stepx">
+        <div class="stepx__n"><span>02</span></div>
+        <div>
+          <h3 data-i18n="step2.t">书面意见</h3>
+          <p data-i18n="step2.d">由主刀医生本人给出：能不能做、建议的术式、替代方案、还需要补充哪些检查。判断不了的时候会写"不确定"，而不是先答应下来。</p>
+          <span class="stepx__meta" data-i18n="step2.m">3 个工作日内</span>
+        </div>
+      </article>
+      <article class="stepx">
+        <div class="stepx__n"><span>03</span></div>
+        <div>
+          <h3 data-i18n="step3.t">书面方案与报价</h3>
+          <p data-i18n="step3.d">术式与人工晶体选项、费用包含与不包含项、预计行程天数、复查节点，一次列全。此时仍可中止，不产生费用。</p>
+          <span class="stepx__meta" data-i18n="step3.m">2 个工作日内</span>
+        </div>
+      </article>
+      <article class="stepx">
+        <div class="stepx__n"><span>04</span></div>
+        <div>
+          <h3 data-i18n="step4.t">签证与行程</h3>
+          <p data-i18n="step4.d">按使领馆要求出具邀请函与行程单，协助安排住宿、接机与翻译。签证由你本人申请，我们不承诺签发结果。</p>
+          <span class="stepx__meta" data-i18n="step4.m">1–2 周（视签证排期）</span>
+        </div>
+      </article>
+      <article class="stepx">
+        <div class="stepx__n"><span>05</span></div>
+        <div>
+          <h3 data-i18n="step5.t">到院、手术与复查</h3>
+          <p data-i18n="step5.d">术前检查与最终方案确认、手术、按节点复查。出院时拿到带英文的病历摘要和后续复查计划，回国后随访通道保持开放。</p>
+          <span class="stepx__meta" data-i18n="step5.m">到院后 5–7 天（白内障）</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 05 费用 ================= -->
+<section class="sec" id="fee">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <p class="kicker" data-i18n="sec.fee.kicker">费用</p>
+        <h2 class="h2" data-i18n="sec.fee.title">报价单上有什么，没有什么</h2>
+      </div>
+      <p class="sec__lead" data-i18n="sec.fee.lead">这一栏的意义是把"到院后被加项"这件事提前消灭。具体金额在你提交资料、确认术式之后给出，不在页面上标一个吸引点击的低价。</p>
+    </div>
+    <div class="fee">
+      <div class="fcol">
+        <h3><span data-i18n="fee.inH">报价包含</span> <em data-i18n="fee.inE">INCLUDED</em></h3>
+        <ul class="flist flist--in">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="fee.i1">术前全套检查：验光、角膜地形图、眼压、眼底、OCT 等</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="fee.i2">手术与麻醉费用</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="fee.i3">人工晶体（按选定的型号，型号与价格在方案里写明）</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="fee.i4">术后用药与约定次数的复查</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="fee.i5">中文 / 英语 / 阿拉伯语陪诊翻译</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="fee.i6">接机与住宿安排（房费另计，见右栏）</span></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h3><span data-i18n="fee.exH">报价不含</span> <em data-i18n="fee.exE">NOT INCLUDED</em></h3>
+        <ul class="flist flist--ex">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 12h10"/></svg><span data-i18n="fee.e1">机票、签证费与旅行保险</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 12h10"/></svg><span data-i18n="fee.e2">住宿与餐饮</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 12h10"/></svg><span data-i18n="fee.e3">与本次眼科手术无关的合并症诊疗</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 12h10"/></svg><span data-i18n="fee.e4">超出约定次数的复查、二次手术及并发症处理</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="promise">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-2.9 7.4-7 9-4.1-1.6-7-4.8-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+      <p data-i18n="fee.promise">报价单一次列全：<b>评估阶段不收费</b>，到院后如需增加项目，必须经你书面同意才计入账单。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 06 可核实 ================= -->
+<section class="sec sec--tint" id="verify">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <p class="kicker" data-i18n="sec.ver.kicker">可核实</p>
+        <h2 class="h2" data-i18n="sec.ver.title">这四件事，你可以自己查</h2>
+      </div>
+      <p class="sec__lead" data-i18n="sec.ver.lead">跨国就医最大的成本不是钱，是信息不对称。以下每一项都给了你独立核对的路径，不必只信这一页。</p>
+    </div>
+    <div class="verify">
+      <div class="vlist">
+        <div class="vitem">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg><span data-i18n="ver.v1.t">执业资质</span></h3>
+          <p data-i18n="ver.v1.d">用医生姓名加执业机构，在国家卫生健康主管部门的医师执业注册信息库中核对执业范围与注册状态。查不到的，就不算数。</p>
+        </div>
+        <div class="vitem">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg><span data-i18n="ver.v2.t">学术与专业身份</span></h3>
+          <p data-i18n="ver.v2.d">论文、学术任职与专业学会身份，可在 PubMed、ORCID 或学会官网检索。只看能打开的原始页面，不看截图和转述。</p>
+        </div>
+        <div class="vitem">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg><span data-i18n="ver.v3.t">手术量与统计口径</span></h3>
+          <p data-i18n="ver.v3.d">近 12 个月主刀例数、并发症的记录方式与统计口径，可书面索取。只给一个漂亮数字、不说口径的，不算证据。</p>
+        </div>
+        <div class="vitem">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg><span data-i18n="ver.v4.t">随访与转诊路径</span></h3>
+          <p data-i18n="ver.v4.d">复查时间点、紧急联系人、出现并发症时的转诊医院与处理路径，在到院当天以书面形式交给你，口头说明不算。</p>
+        </div>
+      </div>
+      <aside class="vpanel">
+        <h3 data-i18n="priv.title">你的资料怎么处理</h3>
+        <ol>
+          <li data-i18n="priv.1">病历与影像只用于本次评估，未经你同意不转交第三方。</li>
+          <li data-i18n="priv.2">跨境传输按最小必要原则，只传评估所需的材料。</li>
+          <li data-i18n="priv.3">评估不收费，也不用留资换取报价。</li>
+          <li data-i18n="priv.4">你可以随时要求删除已提交的资料。</li>
+        </ol>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 07 FAQ ================= -->
+<section class="sec sec--white" id="faq">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <p class="kicker" data-i18n="sec.faq.kicker">常见问题</p>
+        <h2 class="h2" data-i18n="sec.faq.title">来之前，多数人还会问这些</h2>
+      </div>
+      <p class="sec__lead" data-i18n="sec.faq.lead">如果这里没有你的问题，写进表单最后一栏，会一并回复。</p>
+    </div>
+    <div class="faq">
+      <details><summary><span data-i18n="faq.q1">远程评估算不算看病？</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="faq__a" data-i18n="faq.a1">不算。它是对手术可行性的初步判断，不是诊断，也不产生治疗方案。正式诊断与手术方案必须在你到院检查后，由主刀医生面诊确定。</div></details>
+      <details><summary><span data-i18n="faq.q2">我完全不会中文，怎么沟通？</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="faq__a" data-i18n="faq.a2">页面、邮件与即时通讯都可以用英语或阿拉伯语。到院期间的陪诊翻译由我们安排，费用已含在报价里，不按小时另计。</div></details>
+      <details><summary><span data-i18n="faq.q3">需要请多久的假？</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="faq__a" data-i18n="faq.a3">白内障通常 5–7 天，屈光 3–5 天，含术前检查、手术与第一次复查。若需要二次手术或延长观察，会在方案阶段提前告知，不会临时加天数。</div></details>
+      <details><summary><span data-i18n="faq.q4">费用什么时候付？</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="faq__a" data-i18n="faq.a4">评估阶段不收任何费用。到院确认最终方案后按报价单支付，支持境外汇款与刷卡；具体支付方式在方案里写明。</div></details>
+      <details><summary><span data-i18n="faq.q5">检查后说不适合做，怎么办？</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="faq__a" data-i18n="faq.a5">会直接告诉你，并给出替代方向：继续观察、更换术式，或建议在本国处理。不会为了做成一台手术而放宽适应证。</div></details>
+      <details><summary><span data-i18n="faq.q6">可以带家人一起去吗？</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="faq__a" data-i18n="faq.a6">可以。住宿按人数安排；家属的翻译与陪诊同样包含，额外人数产生的费用会提前列明，不在到院后追加。</div></details>
+      <details><summary><span data-i18n="faq.q7">回国以后怎么复查？</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="faq__a" data-i18n="faq.a7">关键节点可以在当地完成。回国前会给你一份带英文的复查计划，注明检查项目与判断标准；后续影像可以线上传给我们做比对。</div></details>
+      <details><summary><span data-i18n="faq.q8">国际保险能报销吗？</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="faq__a" data-i18n="faq.a8">多数国际商业保险不覆盖择期眼科手术，具体以你的保单为准。我们可以提供英文费用明细、病历摘要与手术记录，供你自行提交理赔。</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 08 表单 ================= -->
+<section class="apply" id="apply">
+  <div class="wrap apply__grid">
+    <div>
+      <p class="kicker" data-i18n="form.kicker">远程评估</p>
+      <h2 data-i18n="form.title">把资料发过来，3 个工作日内给你书面意见</h2>
+      <p class="apply__lead" data-i18n="form.lead">填完下面的信息，会自动整理成一段可以直接发出去的内容。检查报告可以拍照附在后面，不需要先翻译。</p>
+      <ul class="apply__pts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg><span data-i18n="form.p1">评估不收费，也不收定金</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg><span data-i18n="form.p2">资料只用于本次评估，可随时要求删除</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg><span data-i18n="form.p3">中文、英语、阿拉伯语均可回复</span></li>
+      </ul>
+    </div>
+    <div class="formcard">
+      <form class="form" id="assessForm" novalidate>
+        <div class="field">
+          <label for="f-name" data-i18n="f.name">姓名 <span>*</span></label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="如：Ahmed Al-Rashid" required>
+        </div>
+        <div class="field">
+          <label for="f-country" data-i18n="f.country">所在国家或地区 <span>*</span></label>
+          <input id="f-country" name="country" type="text" autocomplete="country-name" placeholder="如：阿联酋 / UAE" required>
+        </div>
+        <div class="field">
+          <label for="f-age" data-i18n="f.age">年龄</label>
+          <input id="f-age" name="age" type="number" min="1" max="120" inputmode="numeric" placeholder="如：62">
+        </div>
+        <div class="field">
+          <label for="f-topic" data-i18n="f.topic">想咨询的问题</label>
+          <select id="f-topic" name="topic">
+            <option value="cataract" data-i18n="f.opt1">白内障</option>
+            <option value="refractive" data-i18n="f.opt2">屈光（ICL / SMILE）</option>
+            <option value="unsure" data-i18n="f.opt3">不确定，需要判断</option>
+            <option value="other" data-i18n="f.opt4">其他眼病</option>
+          </select>
+        </div>
+        <div class="field field--full">
+          <label for="f-contact" data-i18n="f.contact">联系方式（WhatsApp 或邮箱） <span>*</span></label>
+          <input id="f-contact" name="contact" type="text" placeholder="+971 50 000 0000 或 name@example.com" required>
+        </div>
+        <div class="field field--full">
+          <label for="f-note" data-i18n="f.note">补充说明</label>
+          <textarea id="f-note" name="note" rows="3" placeholder="症状、度数、既往手术、希望手术的时间，以及你担心的问题。"></textarea>
+        </div>
+        <div class="form__foot">
+          <button class="btn btn--dark" type="submit" id="submitBtn" data-i18n="f.submit">生成并发送</button>
+          <p class="form__note" data-i18n="f.privacy">生成后由你本人确认并点击发送，我们不收集未发出的内容。</p>
+        </div>
+      </form>
+      <div class="sendbox" id="sendbox">
+        <h3 data-i18n="f.okT">已整理好，选择一种方式发送</h3>
+        <p data-i18n="f.okD">下面两种方式都会带上你填写的全部信息。检查报告请作为附件一起发送，拍照即可。</p>
+        <div class="sendbox__btns">
+          <a class="btn btn--solid" id="waBtn" href="#" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn--dark" id="mailBtn" href="#"><span data-i18n="f.mail">用邮件发送</span></a>
+          <button class="btn" type="button" id="resetBtn" style="border:1px solid var(--line-2);background:transparent" data-i18n="f.again">重新填写</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 页脚 ================= -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <p class="foot__brand" data-i18n="brand.cn">视线</p>
+        <p style="max-width:26em;line-height:1.8" data-i18n="foot.brief">面向海外患者的白内障与屈光手术信息、远程评估与行程协调。</p>
+      </div>
+      <div>
+        <h4 data-i18n="foot.h1">页面</h4>
+        <p><a href="#path" data-i18n="nav.a1">治疗路径</a></p>
+        <p><a href="#fee" data-i18n="nav.a2">费用与包含项</a></p>
+        <p><a href="#verify" data-i18n="ver.nav">可核实的信息</a></p>
+        <p><a href="#faq" data-i18n="nav.a3">常见问题</a></p>
+      </div>
+      <div>
+        <h4 data-i18n="foot.h2">联系</h4>
+        <p><a id="footMail" href="mailto:assess@example.com">assess@example.com</a></p>
+        <p><a id="footWa" href="https://wa.me/000000000000" target="_blank" rel="noopener">WhatsApp</a></p>
+        <p class="small" style="margin-block-start:.6rem" data-i18n="foot.hours">回复时间：周一至周五</p>
+      </div>
+    </div>
+    <p class="foot__disc" data-i18n="foot.disc">本页为信息展示与服务说明，不构成医学诊断或治疗建议。远程评估不等同于诊疗行为；手术适应证、风险与并发症以到院检查及主刀医生面诊结论为准。页面所述恢复周期与停留天数为一般情况，个体存在差异。</p>
+    <div class="foot__base">
+      <span data-i18n="foot.rights">© 2026 视线 Sightline</span>
+      <span data-i18n="foot.tpl">示例页面，正式上线前请替换主体信息与联系方式</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ==========================================================
+   可替换配置：上线前只需要改这里
+   email / whatsapp 填入真实联系方式；whatsapp 只填数字，含国家码
+   ========================================================== */
+const CONFIG = {
+  email: "assess@example.com",
+  whatsapp: "000000000000"
+};
+
+const I18N = {
+en: {
+  "brand.cn": "Sightline",
+  "title": "Sightline — Cataract & refractive surgery assessment for international patients",
+  "nav.a1": "Treatment paths", "nav.a2": "Fees & inclusions", "nav.a3": "FAQ", "nav.cta": "Request assessment",
+  "hero.kicker": "Cataract · Refractive surgery · Remote assessment",
+  "hero.h1": "Ask about your eyes first. Then decide about the flight.",
+  "hero.sub": "Information, remote assessment and travel coordination for cataract and refractive surgery, for patients outside China. A written opinion from the operating surgeon within three working days — in Chinese, English or Arabic.",
+  "hero.cta1": "Request a remote assessment", "hero.cta2": "See the five steps",
+  "hero.c1": "3 working days", "hero.c1s": "written opinion", "hero.c2": "Three languages", "hero.c2s": "ZH · EN · AR", "hero.c3": "Day surgery", "hero.c3s": "short stay",
+  "sec.q.kicker": "What patients ask first",
+  "sec.q.title": "What you most want to know, answered before you share a phone number",
+  "sec.q.lead": "These four questions decide whether the trip is worth it. The answers are below — you don't need to leave your details to read them.",
+  "q1.q": "Can my case actually be treated?", "q1.a": "Send your records, refraction and imaging. The operating surgeon gives a written judgement: whether it can be done, which technique is advised, what the alternatives are. When images aren't enough, you'll be told it is uncertain and that an in-person exam is required.", "q1.link": "See the assessment steps",
+  "q2.q": "What will it cost in total?", "q2.a": "A written quotation itemising pre-op tests, the intraocular lens model, surgery and anaesthesia, post-op medication and follow-ups, and interpreting. No fee and no deposit at the assessment stage; anything added after arrival requires your written consent.", "q2.link": "See what is included",
+  "q3.q": "How long do I need to stay?", "q3.a": "Cataract is usually day surgery — plan 5–7 days. Refractive surgery, 3–5 days. Follow-up visits are scheduled in advance and never added at short notice.", "q3.link": "See the itinerary",
+  "q4.q": "What if something goes wrong?", "q4.a": "Follow-ups at day 1, week 1, month 1 and month 3 are written into the discharge plan. The complication referral pathway and an emergency contact are handed to you in writing on the day you arrive.", "q4.link": "See what you can verify",
+  "sec.why.kicker": "The care setting",
+  "sec.why.title": "Why some people fly twelve hours for one eye operation",
+  "sec.why.lead": "Not because it is \"more advanced\". Because of three concrete things: volume, waiting time, and a price agreed before you travel.",
+  "why.r1.t": "High volume, settled technique", "why.r1.d": "High-volume eye centres in China perform among the world's largest annual numbers of cataract and refractive procedures. The surgeon repeats the same operation daily; devices and implants are reliably available.",
+  "why.r2.t": "Weeks, not months", "why.r2.d": "Most centres can assign a specific surgical date within a few weeks. You do not wait several months in a public queue while your vision keeps dropping.",
+  "why.r3.t": "Itemised pricing, agreed in advance", "why.r3.d": "Each procedure is quoted as a package, with inclusions and exclusions stated before you travel. Anything added afterwards needs your written consent.",
+  "why.note": "The above describes the care setting and process only. It is not a promise of outcome. Results vary between individuals; indications, risks and complications are determined by examination on arrival and the surgeon's in-person assessment.",
+  "sec.cmp.kicker": "Two different paths", "sec.cmp.title": "First: is this cataract, or refractive error?",
+  "sec.cmp.lead": "Indications, operating time and recovery differ completely between the two — and so does the itinerary. Choose the wrong path and the rest of the preparation is wasted.",
+  "cmp.th0": "Item", "cmp.th1": "Cataract (phaco + IOL)", "cmp.th2": "Refractive (ICL / SMILE)",
+  "cmp.r1l": "Who it suits", "cmp.r1a": "Lens opacity, vision poor even with glasses, affecting daily life", "cmp.r1b": "18 or older, refraction stable for 12+ months, suitable cornea",
+  "cmp.r2l": "Operating time", "cmp.r2a": "15–30 min per eye", "cmp.r2b": "10–20 min per eye",
+  "cmp.r3l": "Anaesthesia", "cmp.r3a": "Topical, with sedation if needed", "cmp.r3b": "Topical",
+  "cmp.r4l": "Admission", "cmp.r4a": "Day surgery, discharged the same day", "cmp.r4b": "Day surgery, discharged the same day",
+  "cmp.r5l": "When vision improves", "cmp.r5a": "Often the next day; stable over 4–8 weeks", "cmp.r5b": "Hours to next day; normal use in 1–3 days",
+  "cmp.r6l": "Follow-ups", "cmp.r6a": "Day 1, week 1, month 1, month 3", "cmp.r6b": "Day 1, week 1, month 1, month 6",
+  "cmp.r7l": "Both eyes", "cmp.r7a": "Usually staged; the interval follows recovery", "cmp.r7b": "Usually same session or next day, depending on technique and cornea",
+  "cmp.note": "Suitability is decided by the pre-op examination: corneal endothelium, IOP, fundus, dry eye and general health all matter. If you don't qualify, we don't operate — indications are never stretched to fill an operating slot.",
+  "sec.step.kicker": "From enquiry to departure", "sec.step.title": "Five steps, each with a defined deliverable",
+  "sec.step.lead": "No \"hassle-free\" promises. Here is what you receive at each step and how long it takes; anything we cannot do, we say in advance.",
+  "step1.t": "Send your records", "step1.d": "History, refraction, corneal topography, fundus and OCT images, previous surgical records. Phone photos are fine — no need to translate them first; we map the terminology.", "step1.m": "About 10 minutes",
+  "step2.t": "Written opinion", "step2.d": "From the operating surgeon: whether it can be done, which technique is advised, the alternatives, and which further tests are needed. If it cannot be judged, the answer says \"uncertain\" rather than yes.", "step2.m": "Within 3 working days",
+  "step3.t": "Written plan and quotation", "step3.d": "Technique and lens options, inclusions and exclusions, expected length of stay, follow-up points — in one document. You can still stop here at no cost.", "step3.m": "Within 2 working days",
+  "step4.t": "Visa and itinerary", "step4.d": "Invitation letter and itinerary per embassy requirements; accommodation, airport pickup and interpreting arranged. The visa is yours to apply for; we do not promise an outcome.", "step4.m": "1–2 weeks, subject to visa queues",
+  "step5.t": "Arrival, surgery, follow-up", "step5.d": "Pre-op tests and final plan, surgery, scheduled follow-ups. At discharge you receive an English case summary and a follow-up plan; the follow-up channel stays open after you leave.", "step5.m": "5–7 days on site (cataract)",
+  "sec.fee.kicker": "Cost", "sec.fee.title": "What the quotation covers — and what it does not",
+  "sec.fee.lead": "The point of this section is to remove \"surprise additions after arrival\". The figure is given once you send records and confirm the technique; we do not put a teaser price on the page.",
+  "fee.inH": "Included", "fee.inE": "INCLUDED", "fee.exH": "Not included", "fee.exE": "NOT INCLUDED",
+  "fee.i1": "Full pre-op work-up: refraction, corneal topography, IOP, fundus, OCT", "fee.i2": "Surgery and anaesthesia",
+  "fee.i3": "The intraocular lens, by selected model — model and price stated in the plan", "fee.i4": "Post-op medication and the agreed number of follow-ups",
+  "fee.i5": "Interpreting in Chinese, English or Arabic", "fee.i6": "Airport pickup and accommodation arrangement (room rate billed separately)",
+  "fee.e1": "Airfare, visa fees and travel insurance", "fee.e2": "Accommodation and meals",
+  "fee.e3": "Treatment of conditions unrelated to this eye surgery", "fee.e4": "Follow-ups beyond the agreed number, reoperation, and complication management",
+  "fee.promise": "One quotation, listed in full: <b>no fee at the assessment stage</b>, and any item added after arrival is billed only with your written consent.",
+  "sec.ver.kicker": "Verifiable", "sec.ver.title": "Four things you can check yourself",
+  "sec.ver.lead": "The real cost of medical travel is not money, it is information asymmetry. Each item below gives you an independent way to check it — you need not take this page's word.",
+  "ver.v1.t": "Licence to practise", "ver.v1.d": "Search the doctor's name and institution in the national physician registration database to confirm scope and status. If it is not there, it does not count.",
+  "ver.v2.t": "Academic record", "ver.v2.d": "Papers, academic posts and society membership can be checked on PubMed, ORCID or the society's site. Read the original page, not screenshots.",
+  "ver.v3.t": "Case volume and how it is counted", "ver.v3.d": "Primary-surgeon volume for the last 12 months, and how complications are recorded and counted, are available in writing. A pretty number without a stated definition is not evidence.",
+  "ver.v4.t": "Follow-up and referral", "ver.v4.d": "Follow-up dates, an emergency contact, and the referral hospital and pathway if a complication occurs — handed over in writing on arrival. Verbal assurance does not count.",
+  "ver.nav": "What you can verify", "priv.title": "What happens to your records",
+  "priv.1": "Records and images are used for this assessment only; not passed to third parties without your consent.",
+  "priv.2": "Cross-border transfer follows minimal necessity: only what the assessment requires.",
+  "priv.3": "The assessment is free and is never exchanged for your contact details.",
+  "priv.4": "You can ask us to delete submitted material at any time.",
+  "sec.faq.kicker": "Common questions", "sec.faq.title": "What most people still ask before booking",
+  "sec.faq.lead": "If your question is not here, put it in the last field of the form — it will be answered with the rest.",
+  "faq.q1": "Is a remote assessment the same as seeing a doctor?", "faq.a1": "No. It is a preliminary view on surgical feasibility — not a diagnosis, and not a treatment plan. Formal diagnosis and the surgical plan are made after examination on arrival, in person.",
+  "faq.q2": "I don't speak any Chinese. How do we communicate?", "faq.a2": "This page, email and messaging all work in English or Arabic. Interpreting during your stay is arranged by us and included in the quotation — not billed by the hour.",
+  "faq.q3": "How much leave do I need?", "faq.a3": "Typically 5–7 days for cataract and 3–5 days for refractive surgery, including pre-op tests, surgery and the first follow-up. If a second procedure or longer observation is needed, you are told at the planning stage.",
+  "faq.q4": "When do I pay?", "faq.a4": "Nothing is charged at the assessment stage. Payment follows the quotation after the final plan is confirmed on arrival; international transfer and cards are both accepted.",
+  "faq.q5": "What if the tests say I am not suitable?", "faq.a5": "You will be told directly, with alternatives: keep monitoring, change technique, or have it handled locally. Indications are not stretched to fill an operating slot.",
+  "faq.q6": "Can family come with me?", "faq.a6": "Yes. Accommodation is arranged by head count; interpreting and accompaniment for a companion is included, and any extra cost is listed in advance.",
+  "faq.q7": "How do follow-ups work after I go home?", "faq.a7": "Key visits can be done locally. Before you leave you receive an English follow-up plan stating which tests and thresholds matter; later scans can be sent to us for comparison.",
+  "faq.q8": "Will my international insurance cover this?", "faq.a8": "Most international commercial policies exclude elective eye surgery — check your policy. We can provide itemised English invoices, a case summary and operative notes for you to submit a claim.",
+  "form.kicker": "Remote assessment", "form.title": "Send your records — a written opinion within three working days",
+  "form.lead": "Fill in the fields below and the page assembles a ready-to-send message. Photograph your reports and attach them; no translation needed.",
+  "form.p1": "No fee and no deposit", "form.p2": "Used for this assessment only; deletion on request", "form.p3": "Replies in Chinese, English or Arabic",
+  "f.name": "Name <span>*</span>", "f.country": "Country or region <span>*</span>", "f.age": "Age",
+  "f.topic": "What you would like to ask about", "f.opt1": "Cataract", "f.opt2": "Refractive (ICL / SMILE)", "f.opt3": "Not sure — needs assessment", "f.opt4": "Other eye condition",
+  "f.contact": "Contact (WhatsApp or email) <span>*</span>", "f.note": "Anything else",
+  "f.submit": "Assemble and send", "f.privacy": "Nothing is sent until you confirm and press send.",
+  "f.okT": "Ready — choose how to send it", "f.okD": "Both options carry everything you entered. Please attach your reports as photos.",
+  "f.mail": "Send by email", "f.again": "Start over",
+  "f.phName": "e.g. Ahmed Al-Rashid", "f.phCountry": "e.g. United Arab Emirates", "f.phAge": "e.g. 62",
+  "f.phContact": "+971 50 000 0000 or name@example.com", "f.phNote": "Symptoms, prescription, previous surgery, preferred dates, and what worries you.",
+  "foot.brief": "Information, remote assessment and travel coordination for cataract and refractive surgery, for patients outside China.",
+  "foot.h1": "Page", "foot.h2": "Contact", "foot.hours": "Replies: Monday to Friday",
+  "foot.disc": "This page presents information about a service. It is not medical diagnosis or treatment advice. A remote assessment is not a medical consultation; indications, risks and complications are determined by examination on arrival and the surgeon's in-person assessment. Recovery times and length of stay described are typical; individual variation exists.",
+  "foot.rights": "© 2026 Sightline", "foot.tpl": "Sample page — replace entity details and contact information before going live"
+},
+
+ar: {
+  "brand.cn": "سايتلاين",
+  "title": "سايتلاين — تقييم جراحة الساد وتصحيح النظر للمرضى من خارج الصين",
+  "nav.a1": "المسارات العلاجية", "nav.a2": "التكاليف وما يشمله السعر", "nav.a3": "أسئلة شائعة", "nav.cta": "اطلب تقييماً",
+  "hero.kicker": "الساد · تصحيح النظر · تقييم عن بُعد",
+  "hero.h1": "اسأل عن عينيك أولاً،<br>ثم قرّر إن كنت تسافر.",
+  "hero.sub": "معلومات عن جراحة الساد وتصحيح النظر، وتقييم عن بُعد، وتنسيق السفر، للمرضى من خارج الصين. رأي مكتوب من الجرّاح المعالج خلال ثلاثة أيام عمل، بالصينية أو الإنجليزية أو العربية.",
+  "hero.cta1": "اطلب تقييماً عن بُعد", "hero.cta2": "شاهد الخطوات الخمس",
+  "hero.c1": "٣ أيام عمل", "hero.c1s": "رأي مكتوب", "hero.c2": "ثلاث لغات", "hero.c2s": "صيني · إنجليزي · عربي", "hero.c3": "جراحة نهارية", "hero.c3s": "إقامة قصيرة",
+  "sec.q.kicker": "أربعة أسئلة يطرحها المرضى أولاً",
+  "sec.q.title": "ما تريد معرفته أولاً، مجاباً قبل أن تترك رقمك",
+  "sec.q.lead": "هذه الأسئلة الأربعة تحدّد ما إذا كانت الرحلة تستحق. الأجوبة أدناه، ولا تحتاج إلى ترك بياناتك لقراءتها.",
+  "q1.q": "هل يمكن علاج حالتي فعلاً؟", "q1.a": "أرسل تقاريرك وقياس النظر والصور. يعطي الجرّاح المعالج رأياً مكتوباً: هل يمكن الإجراء، وأي تقنية تُنصح، وما البدائل. وإذا لم تكفِ الصور، يُقال لك بوضوح إن الأمر غير مؤكد وإن الفحص الحضوري ضروري.", "q1.link": "شاهد خطوات التقييم",
+  "q2.q": "كم ستكلّف إجمالاً؟", "q2.a": "عرض سعر مكتوب يفصّل الفحوص قبل العملية، وطراز العدسة، والعملية والتخدير، وأدوية ما بعد العملية والمراجعات، والترجمة المرافقة. لا رسوم ولا عربون في مرحلة التقييم، وأي بند يُضاف بعد الوصول يحتاج موافقتك الكتابية.", "q2.link": "ما يشمله السعر",
+  "q3.q": "كم يوماً أحتاج للبقاء؟", "q3.a": "الساد غالباً جراحة نهارية: خطّط لـ ٥–٧ أيام. تصحيح النظر: ٣–٥ أيام. تُجدول المراجعات مسبقاً ولا تُضاف أيام بشكل مفاجئ.", "q3.link": "شاهد البرنامج",
+  "q4.q": "وماذا لو حدثت مشكلة؟", "q4.a": "تُكتب مراجعات اليوم الأول والأسبوع الأول والشهر الأول والشهر الثالث في خطة الخروج. ويُسلَّم إليك كتابياً في يوم وصولك مسار الإحالة عند المضاعفات ورقم الاتصال في الحالات الطارئة.", "q4.link": "ما يمكنك التحقق منه",
+  "sec.why.kicker": "بيئة العلاج", "sec.why.title": "لماذا يسافر بعضهم اثنتي عشرة ساعة لعملية في عين واحدة",
+  "sec.why.lead": "ليس لأنها «أحدث». بل لثلاثة أمور ملموسة: حجم العمليات، ومدة الانتظار، وسعر يُتفق عليه قبل السفر.",
+  "why.r1.t": "حجم كبير وتقنية مستقرة", "why.r1.d": "تُجري مراكز العيون ذات الحجم الكبير في الصين أعداداً سنوية من عمليات الساد وتصحيح النظر تُعد من الأكبر عالمياً. الجرّاح يُجري العملية نفسها يومياً، وتوفّر الأجهزة والعدسات مستقر.",
+  "why.r2.t": "انتظار بالأسابيع لا بالأشهر", "why.r2.d": "تستطيع معظم المراكز تحديد موعد جراحي خلال أسابيع قليلة، بلا انتظار أشهر في قائمة عامة بينما يستمر نظرك في التراجع.",
+  "why.r3.t": "سعر مفصّل يُتفق عليه مسبقاً", "why.r3.d": "يُسعَّر كل إجراء كحزمة، مع بيان المشمول وغير المشمول قبل السفر. وأي إضافة لاحقة تحتاج موافقتك الكتابية.",
+  "why.note": "ما سبق يصف بيئة الرعاية والإجراءات فقط، وليس وعداً بالنتيجة. النتائج تختلف بين الأفراد، وتُحدَّد دواعي العملية والمخاطر والمضاعفات بالفحص عند الوصول وبالمعاينة المباشرة من الجرّاح.",
+  "sec.cmp.kicker": "مساران مختلفان", "sec.cmp.title": "أولاً: هل حالتك ساد أم عيب انكسار؟",
+  "sec.cmp.lead": "دواعي كل منهما ومدة العملية وإيقاع التعافي مختلفة تماماً، وكذلك البرنامج. والمسار الخطأ يُهدر بقية التحضير.",
+  "cmp.th0": "البند", "cmp.th1": "الساد (استحلاب + عدسة داخل العين)", "cmp.th2": "تصحيح النظر (ICL / SMILE)",
+  "cmp.r1l": "لمن يصلح", "cmp.r1a": "عتامة العدسة وضعف النظر حتى مع النظارة، بما يؤثر على الحياة اليومية", "cmp.r1b": "١٨ عاماً أو أكثر، واستقرار المقاس سنة أو أكثر، وقرنية مناسبة",
+  "cmp.r2l": "مدة العملية", "cmp.r2a": "١٥–٣٠ دقيقة للعين", "cmp.r2b": "١٠–٢٠ دقيقة للعين",
+  "cmp.r3l": "التخدير", "cmp.r3a": "تخدير سطحي، مع مهدّئ عند الحاجة", "cmp.r3b": "تخدير سطحي",
+  "cmp.r4l": "الإقامة", "cmp.r4a": "جراحة نهارية، الخروج في اليوم نفسه", "cmp.r4b": "جراحة نهارية، الخروج في اليوم نفسه",
+  "cmp.r5l": "متى يتحسّن النظر", "cmp.r5a": "غالباً في اليوم التالي، والاستقرار خلال ٤–٨ أسابيع", "cmp.r5b": "خلال ساعات إلى اليوم التالي، والعودة للاستخدام اليومي في ١–٣ أيام",
+  "cmp.r6l": "مواعيد المراجعة", "cmp.r6a": "اليوم الأول، الأسبوع الأول، الشهر الأول، الشهر الثالث", "cmp.r6b": "اليوم الأول، الأسبوع الأول، الشهر الأول، الشهر السادس",
+  "cmp.r7l": "العينان معاً", "cmp.r7a": "غالباً على مرحلتين، والفاصل يحدّده التعافي", "cmp.r7b": "غالباً في الجلسة نفسها أو في اليوم التالي، حسب التقنية والقرنية",
+  "cmp.note": "تحدّد الملاءمة بالفحص قبل العملية: بطانة القرنية، وضغط العين، وقاع العين، وجفاف العين، والحالة العامة. وإذا لم تتوفر الشروط لا نُجري العملية، ولا نوسّع الدواعي لملء موعد جراحي.",
+  "sec.step.kicker": "من الاستفسار إلى المغادرة", "sec.step.title": "خمس خطوات، ولكل خطوة مُخرَج محدّد",
+  "sec.step.lead": "لا وعود بـ«رحلة بلا متاعب». هنا ما تحصل عليه في كل خطوة وكم تستغرق؛ وما لا نستطيعه نقوله مسبقاً.",
+  "step1.t": "أرسل تقاريرك", "step1.d": "التاريخ المرضي، وقياس النظر، وخريطة القرنية، وصور قاع العين و OCT، وسجلات العمليات السابقة. صور بالهاتف تكفي، دون ترجمة مسبقة، ونحن نُطابق المصطلحات.", "step1.m": "نحو ١٠ دقائق",
+  "step2.t": "رأي مكتوب", "step2.d": "من الجرّاح المعالج: هل يمكن الإجراء، وأي تقنية تُنصح، والبدائل، وأي فحوص إضافية لازمة. وإذا تعذّر الحكم يُكتب «غير مؤكد» بدل الموافقة المبدئية.", "step2.m": "خلال ٣ أيام عمل",
+  "step3.t": "خطة مكتوبة وعرض سعر", "step3.d": "التقنية وطرازات العدسات، والمشمول وغير المشمول، ومدة الإقامة المتوقعة، ومواعيد المراجعة، في وثيقة واحدة. ويمكنك التوقف هنا دون أي تكلفة.", "step3.m": "خلال يومَي عمل",
+  "step4.t": "التأشيرة والبرنامج", "step4.d": "خطاب دعوة وبرنامج سفر وفق متطلبات السفارة، مع ترتيب الإقامة والاستقبال من المطار والترجمة. التأشيرة تقدّمها بنفسك، ولا نضمن نتيجتها.", "step4.m": "١–٢ أسبوع حسب المواعيد",
+  "step5.t": "الوصول والجراحة والمراجعة", "step5.d": "الفحوص النهائية وتثبيت الخطة، ثم الجراحة والمراجعات المجدولة. وعند الخروج تستلم ملخصاً طبياً بالإنجليزية وخطة متابعة، ويبقى التواصل مفتوحاً بعد مغادرتك.", "step5.m": "٥–٧ أيام في الموقع (الساد)",
+  "sec.fee.kicker": "التكلفة", "sec.fee.title": "ما يشمله عرض السعر وما لا يشمله",
+  "sec.fee.lead": "الغرض من هذا القسم إزالة «الإضافات المفاجئة بعد الوصول». يُعطى الرقم بعد إرسال التقارير وتأكيد التقنية، ولا نضع سعراً جاذباً على الصفحة.",
+  "fee.inH": "يشمل", "fee.inE": "INCLUDED", "fee.exH": "لا يشمل", "fee.exE": "NOT INCLUDED",
+  "fee.i1": "الفحوص الكاملة قبل العملية: قياس النظر، خريطة القرنية، ضغط العين، قاع العين، OCT", "fee.i2": "الجراحة والتخدير",
+  "fee.i3": "العدسة داخل العين حسب الطراز المختار، ويُذكر الطراز والسعر في الخطة", "fee.i4": "أدوية ما بعد العملية والعدد المتفق عليه من المراجعات",
+  "fee.i5": "ترجمة مرافقة بالصينية أو الإنجليزية أو العربية", "fee.i6": "الاستقبال من المطار وترتيب الإقامة (تُحتسب قيمة الغرفة منفصلة)",
+  "fee.e1": "تذاكر الطيران ورسوم التأشيرة وتأمين السفر", "fee.e2": "الإقامة والطعام",
+  "fee.e3": "علاج حالات غير متعلقة بهذه الجراحة", "fee.e4": "مراجعات تتجاوز العدد المتفق عليه، وإعادة الجراحة، ومعالجة المضاعفات",
+  "fee.promise": "عرض سعر واحد ومفصّل: <b>لا رسوم في مرحلة التقييم</b>، وأي بند يُضاف بعد الوصول لا يُحتسب إلا بموافقتك الكتابية.",
+  "sec.ver.kicker": "قابل للتحقق", "sec.ver.title": "أربعة أمور يمكنك التحقق منها بنفسك",
+  "sec.ver.lead": "التكلفة الحقيقية للعلاج عبر الحدود ليست المال، بل تفاوت المعلومات. كل بند أدناه يمنحك طريقاً مستقلاً للتحقق، دون الاكتفاء بكلمة هذه الصفحة.",
+  "ver.v1.t": "ترخيص الممارسة", "ver.v1.d": "ابحث باسم الطبيب والمؤسسة في قاعدة تسجيل الأطباء الوطنية للتأكد من نطاق الترخيص وحالته. وما لا تجده هناك لا يُحتسب.",
+  "ver.v2.t": "السجل الأكاديمي", "ver.v2.d": "يمكن التحقق من الأبحاث والمناصب الأكاديمية وعضوية الجمعيات على PubMed أو ORCID أو موقع الجمعية. اقرأ الصفحة الأصلية لا لقطة الشاشة.",
+  "ver.v3.t": "حجم العمليات وطريقة احتسابه", "ver.v3.d": "عدد العمليات التي أجراها الجرّاح خلال ١٢ شهراً، وطريقة تسجيل المضاعفات واحتسابها، متاحة كتابياً. والرقم الجميل بلا تعريف لا يُعد دليلاً.",
+  "ver.v4.t": "المتابعة ومسار الإحالة", "ver.v4.d": "مواعيد المتابعة، ورقم الطوارئ، ومستشفى الإحالة ومسارها عند حدوث مضاعفات، تُسلَّم كتابياً عند الوصول. والشفهي لا يُحتسب.",
+  "ver.nav": "ما يمكنك التحقق منه", "priv.title": "كيف تُعالج بياناتك",
+  "priv.1": "تُستخدم التقارير والصور لهذا التقييم فقط، ولا تُسلَّم لطرف ثالث دون موافقتك.",
+  "priv.2": "النقل عبر الحدود وفق مبدأ الحد الأدنى: ما يلزم للتقييم فقط.",
+  "priv.3": "التقييم مجاني ولا يُقايض ببياناتك.",
+  "priv.4": "يمكنك طلب حذف ما أرسلته في أي وقت.",
+  "sec.faq.kicker": "أسئلة شائعة", "sec.faq.title": "ما يسأل عنه معظم الناس قبل الحجز",
+  "sec.faq.lead": "إذا لم يكن سؤالك هنا، اكتبه في آخر حقل بالنموذج وسيُجاب مع البقية.",
+  "faq.q1": "هل التقييم عن بُعد كالزيارة الطبية؟", "faq.a1": "لا. هو رأي أولي في جدوى الجراحة، وليس تشخيصاً ولا خطة علاج. التشخيص الرسمي وخطة الجراحة يُحدَّدان بعد الفحص عند الوصول وبالمعاينة المباشرة.",
+  "faq.q2": "لا أعرف الصينية، كيف نتواصل؟", "faq.a2": "الصفحة والبريد والرسائل تعمل بالإنجليزية أو العربية. ونُرتّب ترجمة مرافقة خلال إقامتك، وهي مشمولة في السعر ولا تُحتسب بالساعة.",
+  "faq.q3": "كم إجازة أحتاج؟", "faq.a3": "عادة ٥–٧ أيام للساد و٣–٥ أيام لتصحيح النظر، شاملة الفحوص والجراحة وأول مراجعة. وإذا لزمت جراحة ثانية أو مراقبة أطول يُبلَّغ بذلك في مرحلة التخطيط لا بعد الوصول.",
+  "faq.q4": "متى أدفع؟", "faq.a4": "لا شيء في مرحلة التقييم. الدفع وفق عرض السعر بعد تثبيت الخطة عند الوصول، ويُقبل التحويل الدولي والبطاقات.",
+  "faq.q5": "وإذا تبيّن أن حالتي غير مناسبة؟", "faq.a5": "سيُقال لك مباشرة، مع بدائل: المراقبة، أو تغيير التقنية، أو العلاج في بلدك. ولا نوسّع الدواعي لملء موعد جراحي.",
+  "faq.q6": "هل يمكن أن يأتي أفراد العائلة؟", "faq.a6": "نعم. تُرتَّب الإقامة حسب عدد الأشخاص، والترجمة والمرافقة للمرافق مشمولة، وأي تكلفة إضافية تُذكر مسبقاً.",
+  "faq.q7": "كيف تكون المتابعة بعد عودتي؟", "faq.a7": "يمكن إجراء المراجعات الأساسية محلياً. وقبل مغادرتك تستلم خطة متابعة بالإنجليزية تحدّد الفحوص والمعايير، ويمكن إرسال الصور لاحقاً للمقارنة.",
+  "faq.q8": "هل يغطيها تأميني الدولي؟", "faq.a8": "تُستثني معظم وثائق التأمين التجاري الدولية جراحات العيون الاختيارية، فراجع وثيقتك. ونستطيع تزويدك بفواتير مفصّلة بالإنجليزية وملخص طبي وتقرير العملية لتقديم المطالبة.",
+  "form.kicker": "تقييم عن بُعد", "form.title": "أرسل تقاريرك، ويصلك رأي مكتوب خلال ثلاثة أيام عمل",
+  "form.lead": "املأ الحقول أدناه وستُجمَّع رسالة جاهزة للإرسال. صوّر تقاريرك وأرفقها، دون حاجة للترجمة.",
+  "form.p1": "لا رسوم ولا عربون", "form.p2": "تُستخدم لهذا التقييم فقط وتُحذف عند الطلب", "form.p3": "الرد بالصينية أو الإنجليزية أو العربية",
+  "f.name": "الاسم <span>*</span>", "f.country": "البلد أو المنطقة <span>*</span>", "f.age": "العمر",
+  "f.topic": "ما تريد الاستفسار عنه", "f.opt1": "الساد", "f.opt2": "تصحيح النظر (ICL / SMILE)", "f.opt3": "غير متأكد، يحتاج تقييماً", "f.opt4": "حالة عين أخرى",
+  "f.contact": "وسيلة التواصل (واتساب أو بريد) <span>*</span>", "f.note": "أي تفاصيل أخرى",
+  "f.submit": "تجميع وإرسال", "f.privacy": "لا يُرسل شيء قبل تأكيدك وضغطك على زر الإرسال.",
+  "f.okT": "جاهزة، اختر طريقة الإرسال", "f.okD": "الطريقتان تحملان كل ما أدخلته. أرفق تقاريرك كصور.",
+  "f.mail": "أرسل بالبريد", "f.again": "البدء من جديد",
+  "f.phName": "مثال: أحمد الراشد", "f.phCountry": "مثال: الإمارات", "f.phAge": "مثال: ٦٢",
+  "f.phContact": "+971 50 000 0000 أو name@example.com", "f.phNote": "الأعراض، والمقاس، والعمليات السابقة، والمواعيد المفضلة، وما يقلقك.",
+  "foot.brief": "معلومات عن جراحة الساد وتصحيح النظر، وتقييم عن بُعد، وتنسيق سفر للمرضى من خارج الصين.",
+  "foot.h1": "الصفحة", "foot.h2": "التواصل", "foot.hours": "الرد: الاثنين إلى الجمعة",
+  "foot.disc": "تعرض هذه الصفحة معلومات عن خدمة، وليست تشخيصاً طبياً ولا نصيحة علاجية. والتقييم عن بُعد ليس استشارة طبية؛ وتُحدَّد دواعي العملية والمخاطر والمضاعفات بالفحص عند الوصول وبالمعاينة المباشرة من الجرّاح. مدد التعافي ومدة الإقامة المذكورة شائعة، مع وجود اختلاف بين الأفراد.",
+  "foot.rights": "© 2026 سايتلاين", "foot.tpl": "صفحة نموذجية — استبدل بيانات الجهة ووسائل التواصل قبل النشر"
+}
+};
+
+/* ================= 语言切换 ================= */
+const PH = { "f-name":"f.phName", "f-country":"f.phCountry", "f-age":"f.phAge", "f-contact":"f.phContact", "f-note":"f.phNote" };
+const ZH = new Map();
+document.querySelectorAll("[data-i18n]").forEach(function(el){ ZH.set(el, el.innerHTML); });
+const zhPH = new Map();
+Object.keys(PH).forEach(function(id){ var el = document.getElementById(id); if(el) zhPH.set(el, el.getAttribute("placeholder")); });
+
+var currentLang = "zh";
+
+function applyLang(lang){
+  currentLang = lang;
+  var dict = lang === "zh" ? null : I18N[lang];
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    var key = el.getAttribute("data-i18n");
+    if(lang === "zh"){ el.innerHTML = ZH.get(el); return; }
+    var val = dict && dict[key];
+    el.innerHTML = (val === undefined ? ZH.get(el) : val);
+  });
+  Object.keys(PH).forEach(function(id){
+    var el = document.getElementById(id); if(!el) return;
+    var ph = (lang === "zh") ? zhPH.get(el) : (I18N[lang][PH[id]] || zhPH.get(el));
+    el.setAttribute("placeholder", ph);
+  });
+  var root = document.documentElement;
+  root.lang = (lang === "zh") ? "zh-Hans" : lang;
+  root.dir = (lang === "ar") ? "rtl" : "ltr";
+  document.title = (lang === "zh") ? "视线 Sightline｜海外患者白内障与屈光手术远程评估" : I18N[lang].title;
+  document.querySelectorAll(".langs button").forEach(function(b){
+    b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang));
+  });
+  syncTableLabels();
+  try { localStorage.setItem("sightline-lang", lang); } catch(e){}
+}
+
+/* 移动端表格：把列名注入到单元格 */
+function syncTableLabels(){
+  var heads = Array.prototype.slice.call(document.querySelectorAll(".cmp thead th"));
+  document.querySelectorAll(".cmp tbody tr").forEach(function(tr){
+    Array.prototype.slice.call(tr.children).forEach(function(cell, i){
+      if(i > 0 && heads[i]) cell.setAttribute("data-col", heads[i].textContent.trim());
+    });
+  });
+}
+
+document.querySelectorAll(".langs button").forEach(function(btn){
+  btn.addEventListener("click", function(){ applyLang(btn.getAttribute("data-lang")); });
+});
+
+/* ================= 表单 ================= */
+var form = document.getElementById("assessForm");
+var sendbox = document.getElementById("sendbox");
+var waBtn = document.getElementById("waBtn");
+var mailBtn = document.getElementById("mailBtn");
+
+function topicLabel(){
+  var sel = document.getElementById("f-topic");
+  return sel.options[sel.selectedIndex] ? sel.options[sel.selectedIndex].textContent.trim() : "";
+}
+
+function buildMessage(){
+  var l = currentLang;
+  var L = {
+    zh: { head:"远程评估申请 · 视线 Sightline", name:"姓名", country:"国家/地区", age:"年龄", topic:"咨询问题", contact:"联系方式", note:"补充说明", tail:"检查报告请作为附件一并发送。" },
+    en: { head:"Remote assessment request · Sightline", name:"Name", country:"Country / region", age:"Age", topic:"Topic", contact:"Contact", note:"Notes", tail:"Please attach your reports as photos." },
+    ar: { head:"طلب تقييم عن بُعد · سايتلاين", name:"الاسم", country:"البلد / المنطقة", age:"العمر", topic:"موضوع الاستفسار", contact:"وسيلة التواصل", note:"ملاحظات", tail:"يُرجى إرفاق التقارير كصور." }
+  }[l];
+  var v = function(id){ return (document.getElementById(id).value || "—").trim(); };
+  return [
+    L.head,
+    "",
+    L.name + ": " + v("f-name"),
+    L.country + ": " + v("f-country"),
+    L.age + ": " + v("f-age"),
+    L.topic + ": " + topicLabel(),
+    L.contact + ": " + v("f-contact"),
+    L.note + ": " + v("f-note"),
+    "",
+    L.tail
+  ].join("\n");
+}
+
+form.addEventListener("submit", function(e){
+  e.preventDefault();
+  var required = ["f-name","f-country","f-contact"];
+  var ok = true;
+  required.forEach(function(id){
+    var el = document.getElementById(id);
+    if(!el.value.trim()){ ok = false; el.style.borderBottomColor = "#B2452F"; el.focus(); }
+    else { el.style.borderBottomColor = ""; }
+  });
+  if(!ok) return;
+  var msg = buildMessage();
+  var digits = String(CONFIG.whatsapp).replace(/[^0-9]/g, "");
+  waBtn.href = "https://wa.me/" + digits + "?text=" + encodeURIComponent(msg);
+  mailBtn.href = "mailto:" + CONFIG.email + "?subject=" + encodeURIComponent(msg.split("\n")[0]) + "&body=" + encodeURIComponent(msg);
+  sendbox.setAttribute("data-show", "1");
+  sendbox.scrollIntoView({ block:"nearest", behavior:"smooth" });
+});
+
+document.getElementById("resetBtn").addEventListener("click", function(){
+  form.reset();
+  sendbox.removeAttribute("data-show");
+});
+
+/* ================= 联系方式注入 ================= */
+(function(){
+  var m = document.getElementById("footMail");
+  var w = document.getElementById("footWa");
+  if(m){ m.textContent = CONFIG.email; m.href = "mailto:" + CONFIG.email; }
+  if(w){ w.href = "https://wa.me/" + String(CONFIG.whatsapp).replace(/[^0-9]/g, ""); }
+})();
+
+/* ================= 初始语言 ================= */
+(function(){
+  var q = new URLSearchParams(location.search).get("lang");
+  var stored = null;
+  try { stored = localStorage.getItem("sightline-lang"); } catch(e){}
+  var lang = (q === "zh" || q === "en" || q === "ar") ? q : (stored || "zh");
+  if(lang !== "zh") applyLang(lang); else syncTableLabels();
+})();
+</script>
+</body>
+</html>
