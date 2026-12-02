@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>远程第二意见 · 视线国际眼科</title>
+</head>
+<body>
+<main><p><a href="index.html#second-opinion">打开远程第二意见 / Open remote second opinion</a></p></main>
+<script>
+(function () {
+  var original = new URL(location.href);
+  var target = new URL("index.html", original);
+  ["lang","market"].forEach(function (key) {
+    if (original.searchParams.has(key)) target.searchParams.set(key,original.searchParams.get(key));
+  });
+  var routes = {"#plans":"second-opinion-plans","#apply":"apply-second-opinion","#faq":"second-opinion-faq"};
+  target.hash = Object.hasOwn(routes,original.hash) ? routes[original.hash] : "second-opinion";
+  location.replace(target.href);
+})();
+</script>
+</body>
+</html>
