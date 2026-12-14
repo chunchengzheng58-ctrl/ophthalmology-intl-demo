@@ -792,12 +792,14 @@ html{scroll-padding-block-start:calc(var(--nav-height, 72px) + 12px)}
 .public-demo #enquiryMode,.public-demo #chatHuman,.public-demo .sendbox__tbd,.public-demo .foot p:has(#footMail),.public-demo .foot p:has(#footWa){display:none!important}
 .hero__photo .hero__portrait{object-fit:contain;object-position:center;background:#818085}
 .hero__photo-credit{margin-block-start:.35rem}
-.doc__gallery{margin-block-start:1.4rem;max-width:32rem}
+.doc__gallery{margin-block-start:1.4rem;max-width:54rem}
 .doc__gallery h3{font-family:var(--serif);font-size:1.15rem;margin-block-end:.65rem}
 .doc__gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.6rem,3vw,1rem)}
 .doc__gallery figure{margin:0}
-.doc__gallery img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r);background:#efefef}
-.doc__gallery figcaption{margin-block-start:.35rem;font-size:.85rem;color:var(--muted)}
+.doc__gallery img{width:100%;height:auto;border-radius:var(--r);background:#efefef}
+.doc__gallery-more{margin-block-start:.8rem}
+.doc__gallery-more summary{cursor:pointer;font-weight:600;padding-block:.35rem}
+.doc__gallery-more .doc__gallery-grid{margin-block-start:.55rem}
 </style>
 </head>
 <body>
@@ -1155,14 +1157,61 @@ html{scroll-padding-block-start:calc(var(--nav-height, 72px) + 12px)}
       <h3 id="doctor-gallery-title" data-i18n="photo.title">交流影像</h3>
       <div class="doc__gallery-grid">
         <figure>
-          <img src="assets/doctor-scrubs.jpg" alt="" width="512" height="640" loading="lazy" decoding="async">
-          <figcaption data-i18n="photo.scrubs">王若冰身穿手术服留影</figcaption>
+          <a href="assets/doctor-exchange/DSC06890.JPG">
+            <img src="assets/doctor-exchange/DSC06890.JPG" alt="手术服合影" data-photo-alt="photo.scrubs" width="3648" height="2736" loading="lazy" decoding="async">
+          </a>
         </figure>
         <figure>
-          <img src="assets/doctor-academic-visit.jpg" alt="" width="180" height="224" loading="lazy" decoding="async">
-          <figcaption data-i18n="photo.visit">王若冰学术交流留影</figcaption>
+          <a href="assets/doctor-exchange/victor_glaucoma-8.jpg">
+            <img src="assets/doctor-exchange/victor_glaucoma-8.jpg" alt="交流合影" data-photo-alt="photo.visit" width="640" height="430" loading="lazy" decoding="async">
+          </a>
         </figure>
       </div>
+      <details class="doc__gallery-more">
+        <summary data-i18n="photo.more">展开其余照片</summary>
+        <div class="doc__gallery-grid">
+          <figure>
+            <a href="assets/doctor-exchange/DSC06897.JPG">
+              <img src="assets/doctor-exchange/DSC06897.JPG" alt="手术服合影" data-photo-alt="photo.scrubs" width="3648" height="2736" loading="lazy" decoding="async">
+            </a>
+          </figure>
+          <figure>
+            <a href="assets/doctor-exchange/DSC06899.JPG">
+              <img src="assets/doctor-exchange/DSC06899.JPG" alt="手术服合影" data-photo-alt="photo.scrubs" width="3648" height="2736" loading="lazy" decoding="async">
+            </a>
+          </figure>
+          <figure>
+            <a href="assets/doctor-exchange/DSC06907.JPG">
+              <img src="assets/doctor-exchange/DSC06907.JPG" alt="交流合影" data-photo-alt="photo.visit" width="3648" height="2736" loading="lazy" decoding="async">
+            </a>
+          </figure>
+          <figure>
+            <a href="assets/doctor-exchange/DSC06908.JPG">
+              <img src="assets/doctor-exchange/DSC06908.JPG" alt="交流合影" data-photo-alt="photo.visit" width="3648" height="2736" loading="lazy" decoding="async">
+            </a>
+          </figure>
+          <figure>
+            <a href="assets/doctor-exchange/DSC06913.JPG">
+              <img src="assets/doctor-exchange/DSC06913.JPG" alt="交流合影" data-photo-alt="photo.visit" width="3648" height="2736" loading="lazy" decoding="async">
+            </a>
+          </figure>
+          <figure>
+            <a href="assets/doctor-exchange/DSC06919.JPG">
+              <img src="assets/doctor-exchange/DSC06919.JPG" alt="交流合影" data-photo-alt="photo.visit" width="3648" height="2736" loading="lazy" decoding="async">
+            </a>
+          </figure>
+          <figure>
+            <a href="assets/doctor-exchange/DSC05079.JPG">
+              <img src="assets/doctor-exchange/DSC05079.JPG" alt="交流合影" data-photo-alt="photo.visit" width="3648" height="2736" loading="lazy" decoding="async">
+            </a>
+          </figure>
+          <figure>
+            <a href="assets/doctor-exchange/victor_glaucoma-11.jpg">
+              <img src="assets/doctor-exchange/victor_glaucoma-11.jpg" alt="交流合影" data-photo-alt="photo.visit" width="640" height="440" loading="lazy" decoding="async">
+            </a>
+          </figure>
+        </div>
+      </details>
     </section>
   </div>
 </section>
@@ -3346,14 +3395,14 @@ var EXTRAS3 = {
   };
   var profileCopy = {"zh":{"doc.title":"医生介绍","doc.role":"主任医师 · 博士生导师 · 糖尿病视网膜病变与其他眼底病","doc.details":"展开资质与经历","pf.more":"查看学术履历","pf.nav":"履历目录","pf.cv":"专业履历","pf.papers":"论文","pf.outreach":"公益与科普","pf.paperlist":"展开论文目录","pf.back":"返回医生介绍","pf.note2020":"2020 爱眼日义诊与宣教；腾讯《名医在申边》糖网科普直播。","pf.note2021":"2021 《海上名医》节目数字名片。","pf.note2023":"2023 爱眼日义诊、社区宣教与线上直播。","pf.note2026":"2026 《X诊所》节目资料与录制记录。"},"en":{"doc.title":"Meet the doctor","doc.role":"Senior physician and doctoral supervisor specialising in diabetic retinopathy and other retinal diseases","doc.details":"Qualifications and experience","pf.more":"View academic profile","pf.nav":"Profile contents","pf.cv":"Professional background","pf.papers":"Publications","pf.outreach":"Community outreach and education","pf.paperlist":"Show publication list","pf.back":"Back to doctor introduction","pf.note2020":"2020 Eye Care Day community clinic and public education. Tencent livestream on diabetic retinopathy.","pf.note2021":"2021 Digital programme card for Shanghai Medical Experts.","pf.note2023":"2023 Eye Care Day community clinic, public education and livestreams.","pf.note2026":"2026 X Clinic programme and recording materials."},"ja":{"doc.title":"医師紹介","doc.role":"中国の主任医師・博士課程指導医。糖尿病網膜症などの眼底疾患を専門としています。","doc.details":"資格・経歴を表示","pf.more":"学術経歴を見る","pf.nav":"経歴の目次","pf.cv":"略歴","pf.papers":"論文","pf.outreach":"地域活動・患者向け啓発","pf.paperlist":"論文一覧を表示","pf.back":"医師紹介に戻る","pf.note2020":"2020年 愛眼日の無料相談・啓発活動、テンセントの糖尿病網膜症ライブ配信。","pf.note2021":"2021年 番組『海上名医』のデジタル名刺。","pf.note2023":"2023年 愛眼日の無料相談、地域での啓発、オンライン配信。","pf.note2026":"2026年 『X診所』の番組資料・収録記録。"},"ko":{"doc.title":"의사 소개","doc.role":"중국의 주임의사이자 박사과정 지도교수입니다. 당뇨망막병증 등 망막 질환을 주로 진료합니다.","doc.details":"자격과 경력 펼치기","pf.more":"학술 이력 보기","pf.nav":"이력 목차","pf.cv":"전문 경력","pf.papers":"논문","pf.outreach":"지역사회 활동과 환자 교육","pf.paperlist":"논문 목록 펼치기","pf.back":"의사 소개로 돌아가기","pf.note2020":"2020년 눈 건강의 날 무료 상담과 교육, 텐센트 당뇨망막병증 생방송.","pf.note2021":"2021년 《海上名医》 프로그램 디지털 소개 카드.","pf.note2023":"2023년 눈 건강의 날 무료 상담, 지역사회 교육 및 온라인 방송.","pf.note2026":"2026년 《X诊所》 프로그램 자료와 녹화 기록."},"ar":{"doc.title":"نبذة عن الطبيب","doc.role":"طبيب عيون ومشرف على طلبة الدكتوراه، يختص باعتلال الشبكية السكري وأمراض الشبكية الأخرى.","doc.details":"عرض المؤهلات والخبرة","pf.more":"اطّلع على السيرة الأكاديمية","pf.nav":"محتويات السيرة","pf.cv":"الخبرة المهنية","pf.papers":"الأبحاث المنشورة","pf.outreach":"المبادرات المجتمعية وتثقيف المرضى","pf.paperlist":"عرض قائمة الأبحاث","pf.back":"العودة إلى نبذة الطبيب","pf.note2020":"2020: عيادة توعوية بمناسبة يوم العناية بالعين وبثّ تعليمي عن اعتلال الشبكية السكري على منصة تينسنت.","pf.note2021":"2021: بطاقة تعريف رقمية لبرنامج طبي في شنغهاي.","pf.note2023":"2023: عيادات توعوية وتثقيف مجتمعي وبثّ على الإنترنت.","pf.note2026":"2026: مواد برنامج X Clinic وتوثيق تسجيله."},"ru":{"doc.title":"О враче","doc.role":"Офтальмолог и научный руководитель докторантов. Специализация — диабетическая ретинопатия и другие заболевания сетчатки.","doc.details":"Квалификация и опыт","pf.more":"Научная биография","pf.nav":"Содержание","pf.cv":"Профессиональная биография","pf.papers":"Публикации","pf.outreach":"Общественная и просветительская работа","pf.paperlist":"Показать список публикаций","pf.back":"К представлению врача","pf.note2020":"2020: консультации и просветительская работа ко Дню здоровья глаз, эфир Tencent о диабетической ретинопатии.","pf.note2021":"2021: цифровая карточка шанхайской медицинской программы.","pf.note2023":"2023: консультации ко Дню здоровья глаз, местные просветительские мероприятия и онлайн-эфиры.","pf.note2026":"2026: студийные и программные материалы X Clinic."},"id":{"doc.title":"Profil dokter","doc.role":"Dokter senior di Tiongkok dan pembimbing doktoral, dengan fokus pada retinopati diabetik dan penyakit retina lainnya.","doc.details":"Lihat kualifikasi dan pengalaman","pf.more":"Lihat riwayat akademik","pf.nav":"Isi profil","pf.cv":"Riwayat profesi","pf.papers":"Publikasi","pf.outreach":"Kegiatan masyarakat dan edukasi","pf.paperlist":"Tampilkan daftar publikasi","pf.back":"Kembali ke profil dokter","pf.note2020":"2020: konsultasi dan edukasi pada Hari Peduli Mata serta siaran langsung Tencent tentang retinopati diabetik.","pf.note2021":"2021: kartu profil digital program medis Shanghai.","pf.note2023":"2023: konsultasi Hari Peduli Mata, edukasi masyarakat, dan siaran daring.","pf.note2026":"2026: materi acara dan rekaman X Clinic."},"vi":{"doc.title":"Giới thiệu bác sĩ","doc.role":"Bác sĩ cao cấp tại Trung Quốc, hướng dẫn nghiên cứu sinh tiến sĩ, tập trung vào bệnh võng mạc đái tháo đường và các bệnh võng mạc khác.","doc.details":"Xem năng lực và kinh nghiệm","pf.more":"Xem hồ sơ học thuật","pf.nav":"Mục lục hồ sơ","pf.cv":"Kinh nghiệm chuyên môn","pf.papers":"Công bố khoa học","pf.outreach":"Hoạt động cộng đồng và giáo dục người bệnh","pf.paperlist":"Mở danh sách công bố","pf.back":"Quay về phần giới thiệu bác sĩ","pf.note2020":"2020: tư vấn và truyền thông nhân Ngày Chăm sóc Mắt, phát trực tiếp trên Tencent về bệnh võng mạc đái tháo đường.","pf.note2021":"2021: thẻ giới thiệu điện tử của chương trình y khoa Thượng Hải.","pf.note2023":"2023: tư vấn Ngày Chăm sóc Mắt, truyền thông cộng đồng và phát trực tiếp.","pf.note2026":"2026: tài liệu chương trình và ghi hình X Clinic."}};
   var photoCopy = {
-    zh: {"photo.title":"交流影像","photo.scrubs":"王若冰身穿手术服留影","photo.visit":"王若冰学术交流留影","photo.credit":"半身照由原肖像 AI 扩图","photo.alt":"王若冰主任医师半身像"},
-    en: {"photo.title":"Photos","photo.scrubs":"Dr. Ruobing Wang in surgical scrubs","photo.visit":"Dr. Ruobing Wang during an academic visit","photo.credit":"Waist-up portrait extended from the original with AI","photo.alt":"Waist-up portrait of Dr. Ruobing Wang"},
-    ar: {"photo.title":"صور من الزيارات","photo.scrubs":"الدكتورة روبينغ وانغ بملابس الجراحة","photo.visit":"الدكتورة روبينغ وانغ خلال زيارة أكاديمية","photo.credit":"صورة شخصية موسّعة من الصورة الأصلية بالذكاء الاصطناعي","photo.alt":"صورة للدكتورة روبينغ وانغ من الخصر إلى أعلى"},
-    ru: {"photo.title":"Фотографии","photo.scrubs":"Доктор Жобин Ван в хирургической форме","photo.visit":"Доктор Жобин Ван во время академического визита","photo.credit":"Поясной портрет создан на основе исходного снимка с помощью ИИ","photo.alt":"Поясной портрет доктора Жобин Ван"},
-    id: {"photo.title":"Galeri foto","photo.scrubs":"Dr. Ruobing Wang mengenakan pakaian bedah","photo.visit":"Dr. Ruobing Wang saat kunjungan akademik","photo.credit":"Potret setengah badan diperluas dari foto asli dengan AI","photo.alt":"Potret setengah badan Dr. Ruobing Wang"},
-    vi: {"photo.title":"Hình ảnh","photo.scrubs":"Bác sĩ Ruobing Wang trong trang phục phẫu thuật","photo.visit":"Bác sĩ Ruobing Wang trong chuyến giao lưu học thuật","photo.credit":"Ảnh bán thân được mở rộng từ ảnh gốc bằng AI","photo.alt":"Chân dung bán thân của bác sĩ Ruobing Wang"},
-    ja: {"photo.title":"交流時の写真","photo.scrubs":"手術着姿の王若冰医師","photo.visit":"学術交流時の王若冰医師","photo.credit":"元の肖像写真をAIで拡張した上半身写真","photo.alt":"王若冰医師の上半身の肖像"},
-    ko: {"photo.title":"교류 사진","photo.scrubs":"수술복을 입은 왕뤄빙 의사","photo.visit":"학술 교류 중인 왕뤄빙 의사","photo.credit":"원본 인물 사진을 AI로 확장한 상반신 사진","photo.alt":"왕뤄빙 의사의 상반신 사진"},
+    zh: {"photo.title":"交流影像","photo.scrubs":"手术服合影","photo.visit":"交流合影","photo.more":"展开其余照片","photo.credit":"半身照由原肖像 AI 扩图","photo.alt":"王若冰主任医师半身像"},
+    en: {"photo.title":"Photos","photo.scrubs":"Group photo in surgical scrubs","photo.visit":"Photo from an exchange visit","photo.more":"Show more photos","photo.credit":"Waist-up portrait extended from the original with AI","photo.alt":"Waist-up portrait of Dr. Ruobing Wang"},
+    ar: {"photo.title":"صور من الزيارات","photo.scrubs":"صورة جماعية بملابس الجراحة","photo.visit":"صورة من زيارة تبادلية","photo.more":"عرض المزيد من الصور","photo.credit":"صورة شخصية موسّعة من الصورة الأصلية بالذكاء الاصطناعي","photo.alt":"صورة للدكتورة روبينغ وانغ من الخصر إلى أعلى"},
+    ru: {"photo.title":"Фотографии","photo.scrubs":"Фотография в хирургической форме","photo.visit":"Фотография со встречи","photo.more":"Показать остальные фотографии","photo.credit":"Поясной портрет создан на основе исходного снимка с помощью ИИ","photo.alt":"Поясной портрет доктора Жобин Ван"},
+    id: {"photo.title":"Galeri foto","photo.scrubs":"Foto bersama dalam pakaian bedah","photo.visit":"Foto kunjungan","photo.more":"Tampilkan foto lainnya","photo.credit":"Potret setengah badan diperluas dari foto asli dengan AI","photo.alt":"Potret setengah badan Dr. Ruobing Wang"},
+    vi: {"photo.title":"Hình ảnh","photo.scrubs":"Ảnh chụp chung trong trang phục phẫu thuật","photo.visit":"Ảnh trong buổi giao lưu","photo.more":"Xem thêm ảnh","photo.credit":"Ảnh bán thân được mở rộng từ ảnh gốc bằng AI","photo.alt":"Chân dung bán thân của bác sĩ Ruobing Wang"},
+    ja: {"photo.title":"交流時の写真","photo.scrubs":"手術着での記念写真","photo.visit":"交流時の記念写真","photo.more":"ほかの写真を見る","photo.credit":"元の肖像写真をAIで拡張した上半身写真","photo.alt":"王若冰医師の上半身の肖像"},
+    ko: {"photo.title":"교류 사진","photo.scrubs":"수술복 차림의 단체 사진","photo.visit":"교류 중 찍은 사진","photo.more":"사진 더 보기","photo.credit":"원본 인물 사진을 AI로 확장한 상반신 사진","photo.alt":"왕뤄빙 의사의 상반신 사진"},
   };
   Object.keys(photoCopy).forEach(function (code) {
     Object.assign(code === "zh" ? ZH : DICT[code], photoCopy[code]);
@@ -3395,6 +3444,10 @@ var EXTRAS3 = {
       else el.removeAttribute("lang");
     });
     document.querySelector(".hero__portrait").alt = localized(code, "photo.alt", ZH["photo.alt"]);
+    document.querySelectorAll("[data-photo-alt]").forEach(function (img) {
+      var key = img.dataset.photoAlt;
+      img.alt = localized(code, key, ZH[key]);
+    });
     document.querySelectorAll("[data-ph]").forEach(function (el) {
       var k = el.dataset.ph;
       var v = localized(code, k, PH[k]);
